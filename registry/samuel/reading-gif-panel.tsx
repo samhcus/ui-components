@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { ShoppingCartSimple } from "@phosphor-icons/react";
-import { reading, buyLink, type Book } from "@/components/reading-panel/reading-data";
+import { reading as originalReading, buyLink, type Book } from "@/components/reading-panel/reading-data";
 import { SocialDock } from "@/components/reading-panel/social-dock";
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
@@ -12,6 +12,20 @@ import {
   MorphingDialogContent, MorphingDialogTitle, MorphingDialogSubtitle,
   MorphingDialogDescription,
 } from "@/components/motion-primitives/morphing-dialog";
+
+// Preserve the World War Z details as they appeared when removed from samhc.us.
+const worldWarZ: Book = {
+    title: "World War Z",
+    author: "Max Brooks",
+    cover: "/reading/worldwarz-cover.jpg",
+    status: "reading",
+    about:
+      "An oral history of the zombie war, told after the fact through dozens of survivor interviews spanning the globe. Brooks uses the outbreak as a lens on how governments, economies, and ordinary people actually behave under collapse: less a horror novel than a chillingly plausible geopolitical case study. Politics in the zombie apocalypse. Love it.",
+    buyUrl: "https://www.amazon.com/s?k=World+War+Z+Max+Brooks",
+  };
+const reading = originalReading.map((book) =>
+  book.title === worldWarZ.title ? worldWarZ : book
+);
 
 const DESC_VARIANTS = {
   initial: { opacity: 0, y: 10, scale: 0.97 },
@@ -24,7 +38,7 @@ function BookCover({ book }: { book: Book }) {
   return (
     <MorphingDialog transition={{ type: "spring", bounce: 0.05, duration: 0.28 }}>
       <MorphingDialogTrigger className="group block cursor-pointer">
-        <div className="w-[58px] overflow-hidden rounded-md shadow-[0_10px_30px_rgba(0,0,0,0.55)] transition-transform duration-200 ease-out active:scale-[0.97] md:w-[72px] md:rounded-lg">
+        <div className="w-[58px] overflow-hidden rounded-md shadow-[0_10px_30px_rgba(0,0,0,0.55)] transition-[transform,box-shadow] duration-200 ease-out [@media(hover:hover)]:group-hover:-translate-y-1 [@media(hover:hover)]:group-hover:shadow-[0_14px_34px_rgba(0,0,0,0.6)] active:scale-[0.97] md:w-[72px] md:rounded-lg">
           <Image
             src={book.cover}
             alt={`${book.title} cover`}

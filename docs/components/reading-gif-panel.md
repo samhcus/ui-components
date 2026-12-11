@@ -5,9 +5,10 @@ and Buy Me a Coffee were removed from the homepage. All five original buttons
 remain in this library version, alongside the overlapping book covers and
 morphing book details and purchase links.
 
-The panel JSX and BookCover implementation were extracted without changing
-their markup, classes, or behavior. Only the wrapper and import paths needed
-to expose the panel independently were added. The original SocialDock and
+The panel preserves the original composition. Its BookCover implementation
+matches the homepage component at removal, including the hover lift and shadow.
+Only import paths differ. World War Z also retains its description and purchase
+link from the homepage at removal. The frozen source snapshot remains unchanged. The original SocialDock and
 reading data are byte-for-byte copies. The full original ReadingSection source
 is also included as `docs/reading-section-original.txt`.
 
