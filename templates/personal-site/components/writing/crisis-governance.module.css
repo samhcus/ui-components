@@ -1,0 +1,44 @@
+.essay {
+  --essay-accent: #31583d;
+  font-size: 17px;
+  line-height: 1.85;
+  letter-spacing: -0.008em;
+  color: var(--foreground);
+}
+:global(.dark) .essay { --essay-accent: #a8c59f; }
+.header { padding: 32px 0 28px; }
+.header h1 {
+  margin: 0;
+  max-width: 620px;
+  font-size: clamp(28px, 4vw, 36px);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+.byline { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 9px; margin-top: 22px; font-size: 13px; color: var(--muted-foreground); letter-spacing: 0; }
+.essay a { color: var(--essay-accent); text-decoration: underline; text-decoration-color: currentColor; text-underline-offset: 4px; }
+.essay a:hover { text-decoration-thickness: 2px; }
+.essay a:focus-visible { outline: 2px solid var(--essay-accent); outline-offset: 5px; border-radius: 2px; }
+.section { display: flow-root; }
+.books { float: left; display: flex; align-items: flex-start; gap: 9px; margin: 6px 22px 12px 0; }
+.books img { width: 72px; height: auto; display: block; }
+.essay p { margin: 0 0 1.35em; }
+.essay strong { font-weight: 650; color: var(--essay-accent); }
+.essay cite { font-style: italic; }
+.essay em { font-family: Georgia, "Times New Roman", serif; font-style: italic; }
+.essay h2 { margin: 2.8em 0 1em; font-size: 20px; line-height: 1.4; letter-spacing: -0.025em; font-weight: 600; text-wrap: balance; scroll-margin-top: 80px; }
+.references { margin-top: 56px; border-top: 1px solid var(--border); padding-top: 4px; }
+.references p { padding-left: 22px; text-indent: -22px; font-size: 13px; line-height: 1.85; letter-spacing: 0; overflow-wrap: anywhere; }
+@media (max-width: 600px) {
+  .essay { font-size: 16px; line-height: 1.8; }
+  .header { padding-top: 40px; }
+  .byline { gap: 4px 7px; }
+  .essay h2 { font-size: 18px; }
+  .books { float: none; gap: 12px; margin: 28px 0; }
+  .books img { width: 82px; }
+}
+@media print {
+  .essay { --essay-accent: #000; color: #000; font-size: 11pt; }
+  .essay h2 { break-after: avoid; }
+}

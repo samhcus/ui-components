@@ -1,0 +1,5451 @@
+{
+  "name": "personal-site",
+  "title": "Samuel's complete personal site",
+  "source": {
+    "repository": "https://github.com/samhcus/personal-site",
+    "commit": "247c600bb163d3275cead23e6629cb25ccf78335",
+    "capturedAt": "2026-12-11T14:14:58-08:00"
+  },
+  "fileCount": 222,
+  "componentCount": 76,
+  "files": [
+    {
+      "path": ".dockerignore",
+      "sha256": "d9118b243874eeeff65f7490c93ef5182ec930f1fccb300a383b52ac1b63d6bc",
+      "bytes": 130,
+      "type": "text",
+      "language": "text"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "8b3e4706db7932fb3fc77a87f4aaa9be70b8dc331979b4fc73f121fc63c2b7a0",
+      "bytes": 649,
+      "type": "text",
+      "language": "text"
+    },
+    {
+      "path": ".npmrc",
+      "sha256": "fa60b8d61b569a6eec61b6d5001e28cde28eb8718ad5e247122d427089ef0a28",
+      "bytes": 21,
+      "type": "text",
+      "language": "text"
+    },
+    {
+      "path": "Dockerfile",
+      "sha256": "f2ee3d59bab5c30f1ba7cd32b5d9cb5816ebc11272b4bcb30827366593e0ff3f",
+      "bytes": 684,
+      "type": "text",
+      "language": "dockerfile"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "f43fd2175c1dbe954b08f5d60f31883e3d3bacc852ecbbf9176d0a737d2bde72",
+      "bytes": 1063,
+      "type": "text",
+      "language": "text"
+    },
+    {
+      "path": "NOTICE.md",
+      "sha256": "e3914fe8c991395f0409b809cf5db6ba250e529d6f0c75f4b2edb15436b1dc61",
+      "bytes": 513,
+      "type": "text",
+      "language": "markdown"
+    },
+    {
+      "path": "README.md",
+      "sha256": "77044106e732b5a3200271dbdab6b0bb9ab804b10176e31ea74b4f0bb15ba7f9",
+      "bytes": 1116,
+      "type": "text",
+      "language": "markdown"
+    },
+    {
+      "path": "TEMPLATE.md",
+      "sha256": "d0596b0a998af9873db094f81a62fd4badd1a991e99caeeb716966d9e8ef8c18",
+      "bytes": 1911,
+      "type": "text",
+      "language": "markdown"
+    },
+    {
+      "path": "app/globals.css",
+      "sha256": "6e32d3df947ce1384328c585aabc7dd07ecd02332a6fcde66cc9d699bbf4a238",
+      "bytes": 34016,
+      "type": "text",
+      "language": "css"
+    },
+    {
+      "path": "app/icon.png",
+      "sha256": "45e5ab8453685ee53ffbe176470297af4f2feef9c0b913078d5ba1e71b476fba",
+      "bytes": 275064,
+      "type": "image"
+    },
+    {
+      "path": "app/layout.tsx",
+      "sha256": "96505c491e31d32b41a32bd99c4ff8a513b81860860fcb0bb3a255c209ef75bb",
+      "bytes": 4919,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "app/page.tsx",
+      "sha256": "2910af9ed8426a1195f6169a3ad0d69db716cd9a582f39eca2df3300b7c18e37",
+      "bytes": 647,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "app/sandbox/[tool]/page.tsx",
+      "sha256": "a8c3d5160cdfde817ddc61ee0929c28c6880f1ec0e63a740d5a46204863431be",
+      "bytes": 972,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "app/sandbox/page.tsx",
+      "sha256": "51da6d80148bf632017c04f9ceae3c02809b6920b10ca3d898aba14a8273c9bb",
+      "bytes": 478,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "app/writing/[slug]/page.tsx",
+      "sha256": "076a1f5be5c108f5d32f1be9fc32e42255ccd1e104b41f1fce30b38a4caf7f00",
+      "bytes": 3202,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components.json",
+      "sha256": "66fcb35bb460044948b95e9ac11cf03593c19fc94d234bacbe049750c1ee4007",
+      "bytes": 760,
+      "type": "text",
+      "language": "json"
+    },
+    {
+      "path": "components/agent-roster.tsx",
+      "sha256": "3d8f4e006fdee901f74a6d9aa39fef1b54c805d70d17094bab23c5b6f99a8c66",
+      "bytes": 16585,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/background-effects.tsx",
+      "sha256": "790a551d440636af8712bffad9bbfe760781b06dbf488783050c80a6d171603d",
+      "bytes": 45807,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/brand/cat-mark.tsx",
+      "sha256": "bd08d62becaaca1b183d027f9939599fd5639bc0dcb8292d22a81e7f958eb274",
+      "bytes": 1568,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/brand/chopsticks-wordmark.tsx",
+      "sha256": "8293b2e680a797c8e9cb8a8a831cddf806a260ed1a87fc51e88d7f14394b84a5",
+      "bytes": 848,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/brand/clain-wordmark.tsx",
+      "sha256": "e430fff55b47d33e8acd0458de0c923eb48111a377a7f38effa3eeed13f3390f",
+      "bytes": 1671,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/brand/components-wordmark.tsx",
+      "sha256": "493281cb086e89c8bb5a7c318a0d54a4f9ca203dc769be3c7e41dbdf2c8bc7e4",
+      "bytes": 881,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/brand/design-wordmark.tsx",
+      "sha256": "05307433f31b577691d0f9c49d28fe8ef04cb6cc6ea9dd3c9d61e22e84ce301f",
+      "bytes": 1390,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/brand/flags.tsx",
+      "sha256": "57ec9a600dded9ff3d9ee65bffeba4505563cb5f30a119502ace1de12a083710",
+      "bytes": 4045,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/brand/ig-gradient.tsx",
+      "sha256": "4715bda36b82af24d0530e5a729f71b666bf8279d5c75a01e9749ce79354bb7e",
+      "bytes": 904,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/brand/just-for-fun-wordmark.tsx",
+      "sha256": "a35bf459c856dfb784747bef73072d5187d6912f168b93df158269230dc98141",
+      "bytes": 1167,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/brand/madhouse-keychain.tsx",
+      "sha256": "50e0e8c1706de467864839ec0ef9143820b1356e2ef66537edf35dd7e038bf15",
+      "bytes": 6509,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/brand/madhouse-wordmark.tsx",
+      "sha256": "43a31078c1990308d38379790741d1d11534e61fcb7481f62cf5de707f7835e4",
+      "bytes": 856,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/brand/pixel-wordmark.tsx",
+      "sha256": "47ae9c53eb961c9ab20188ee07a78ad0b60f49938e990cc2e272a9bf6b3d098f",
+      "bytes": 2483,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/brand/projects-wordmark.tsx",
+      "sha256": "bb2add7b17849419288ca94e0b701a30f36f2bd6434900afcae62881696e0a56",
+      "bytes": 498,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/brand/samuel-ui-wordmark.tsx",
+      "sha256": "5291558e3abbf776e9ef4a323660280c849b065079956bedc490749c7e4186e6",
+      "bytes": 1792,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/brand/sandbox-wordmark.tsx",
+      "sha256": "5cf7d5caab4dfc10674159f8660268b48c63e63028e9231aa8b9e2c6624e0ce7",
+      "bytes": 1289,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/brand/social-dock.tsx",
+      "sha256": "09fd02b272f1448e44c8baee1e5a558a85d4b70dfd3a5d4d7a386343b5193102",
+      "bytes": 3282,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/brand/wok-logo.tsx",
+      "sha256": "2f1eab22ee7394146e80ad43a94c42ad0c64516a3d931b446884a337b3fb8285",
+      "bytes": 1479,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/brand/writing-wordmark.tsx",
+      "sha256": "6f4c8aae358b151a608a72e4e3eec1627d8dc5154023260c6c6cd2ac6b7872d6",
+      "bytes": 1422,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/cat-cursor.tsx",
+      "sha256": "5ea69e56d7c9196d38d2da5ad8043cfbdf6725174343c4bb82daa24398070c8b",
+      "bytes": 14529,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/components-panel-editor.tsx",
+      "sha256": "0aa8fedf5643c512bfce9194cf106f6fbaf66db5aeac9379d05182f4f86a70ea",
+      "bytes": 48260,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/design-section.tsx",
+      "sha256": "00ed0c937b6ff6575f9c7ed9ea16e629da6525ee14036af3bddee4f4fe092ab8",
+      "bytes": 14062,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/design/design-assets.tsx",
+      "sha256": "10bdd125f02ee98b7cf7bc0fcfa28e5f25ffd030ab45c565ff1bb0e2ef2885dd",
+      "bytes": 3544,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/design/design-bodies.tsx",
+      "sha256": "e4850560a14e52a95e1183abf14eb3b8fd287b31b311d0eadc5b31812be5a7fb",
+      "bytes": 14133,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/design/dynamic-toolbar-demo.tsx",
+      "sha256": "d7b9edf5753367224189ddde4995a43937617f3b6934b32c630938a069eb4e23",
+      "bytes": 32238,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/design/qp-dither.tsx",
+      "sha256": "c6921153810b8628f72c0f30a0e2d0b5a0a88c2240d230357e4a41f7aec7fbc9",
+      "bytes": 17049,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/design/web-haptics-demo.tsx",
+      "sha256": "6bdd28d2986c95812c990048e35cefa48015aa42c261621b496f39b298b6a7ce",
+      "bytes": 7981,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/discontinued-stamp.tsx",
+      "sha256": "68bb7010ea9e608bcd62055f3816b3bb0d81e0209948575845447c7301b902d5",
+      "bytes": 1918,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/fancy/physics/gravity.tsx",
+      "sha256": "24e12ab44096cd8d7d0904951df0ab344f59e13995ed91651bb8dd05632dd7fe",
+      "bytes": 13968,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/free-tag.tsx",
+      "sha256": "810f473d818dff6b147fdd605203f2b927b5eaf8860ed73fec98054578f8adf8",
+      "bytes": 5350,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/loading-screen.tsx",
+      "sha256": "84285f8337a79d393016b0f32be5f9ea0ad64fc07e4dbf0c904ffb8bd1089173",
+      "bytes": 30273,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/madhouse-panel.tsx",
+      "sha256": "c4b0b2d32b71828249e692fd14e075ebc9b1ad20147856187fbebd7efbb3fcdc",
+      "bytes": 562,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/mobile-scale.tsx",
+      "sha256": "1db7e23e06862bf99a718c0d30c141a4ef0da259344a7fefbb102e609172a6da",
+      "bytes": 1179,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/motion-primitives/cursor.tsx",
+      "sha256": "3b8e85039373c13159f0331f50ade48c202f1d2cd99c3622b82db3b3e3125192",
+      "bytes": 2905,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/motion-primitives/morphing-dialog.tsx",
+      "sha256": "369e5e3231f8bc5796908f008663af62439ddd3252f3a646061528effccd89fc",
+      "bytes": 10590,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/notification.tsx",
+      "sha256": "8f08f1cf28e0eb048d39dd137a34fe758b775248adc060a9e44fc438fdbb71c5",
+      "bytes": 3976,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/overlay-controls.tsx",
+      "sha256": "ccc9c22bbef4ed8993f5ccbe77b434de18cc49fa00868a7924eb866c7cc6ca9d",
+      "bytes": 1362,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/playground/gradient-playground.tsx",
+      "sha256": "a169e754414d2d448eb753fee3188a48792e79738ec68a233f7a3045eaa377af",
+      "bytes": 10044,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/playground/lanyard-scene.tsx",
+      "sha256": "8b30bf40103fcecb0d395962663fcadf76dd64e562a3b04c3169e6f890a46408",
+      "bytes": 9130,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/playground/playground.tsx",
+      "sha256": "b6a80bd4e56a685021e93c41b2b20deea336cc3b4bf32a0dfdc5a3a58600444d",
+      "bytes": 7990,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/playground/sandbox-experience.tsx",
+      "sha256": "601fe8b489c252c897206cad6b7b876147df718422bffb85e385ef5942102007",
+      "bytes": 6448,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/playground/sandbox-stage.tsx",
+      "sha256": "c0391c1d0db6fae4c99d07837a04dd7c4794edfe58feb73f0a80ce87cb626466",
+      "bytes": 1589,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/playground/scenes.ts",
+      "sha256": "d6cd48ab68588d6086bbdc52fb3d3203a54749f25d483505d4d13f1668551a96",
+      "bytes": 681,
+      "type": "text",
+      "language": "typescript"
+    },
+    {
+      "path": "components/playground/ticket-scene.tsx",
+      "sha256": "cec2df07b2cb8d21424f074465e89909b3bb37c832e534fb43a341e93188b36d",
+      "bytes": 3805,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/post-overlay-shell.tsx",
+      "sha256": "ccdfe6450d31d8627ab9b78d817899b69ae7f5b3095c76efea78927ca1cc22d7",
+      "bytes": 2352,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/projects-grid.tsx",
+      "sha256": "f35ea3f7973d6215a354f309b65f263a61da7c3a0111170e1cc5ab4318ae3f22",
+      "bytes": 34117,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/qp-dither-panel.tsx",
+      "sha256": "11fba4ac64297d76b2e6bdbd1bafff1b179fc7502a630f26b02a8c9fbc47f53f",
+      "bytes": 419,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/reading-panel/reading-data.ts",
+      "sha256": "6c9252ca616d270dbaac2e86ba1c7505312bed8474bafb5c6adb74f22fe04bd2",
+      "bytes": 1852,
+      "type": "text",
+      "language": "typescript"
+    },
+    {
+      "path": "components/reading-panel/social-dock.css",
+      "sha256": "a1257f091abb664323350e10a05074d80ba1e8b21f1fb724172b5f8f1d31d46f",
+      "bytes": 3454,
+      "type": "text",
+      "language": "css"
+    },
+    {
+      "path": "components/reading-panel/social-dock.tsx",
+      "sha256": "a556b63815d4b33073fc1d9a9f8846a35fcb8c24fba3ac27699107ce7d90950f",
+      "bytes": 3778,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/reading-section.tsx",
+      "sha256": "0bf4e1b9761fc2941e87a69ff20acacb355a94aa55b6f410968840ba03d70fac",
+      "bytes": 4996,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/reveal.tsx",
+      "sha256": "dda1ba3edd76de4022db1c61873cb65916892a20c28f70b9959f0f85e81d5c85",
+      "bytes": 670,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/site-chrome.tsx",
+      "sha256": "b59c31a3840034dfd9da26b7d86cf157a3f458844760e03fd063f8a4a9083a62",
+      "bytes": 541,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/toolbar-support/aurora.tsx",
+      "sha256": "761f62886c35e6e5ae538d327a9f721ac57a20a79fa6a77ed05c347c6c6b8ab8",
+      "bytes": 2006,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/toolbar-support/bubble-field.tsx",
+      "sha256": "a259a19bec9f8a028244db3976b8c9b92468211896e0b8a6fcfce3c1e1af1585",
+      "bytes": 3059,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/toolbar-support/hue-slider.tsx",
+      "sha256": "3d9ec29b092efa38575d9e25e97c642f735fbba7185a64be0459fd7a8e3070cc",
+      "bytes": 2473,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/toolbar.tsx",
+      "sha256": "2e653d5809c42b16f3a2ea9efa2db506c5978bf49195d1c82e7b04dfa82a53b1",
+      "bytes": 77901,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/ui/3d-globe.tsx",
+      "sha256": "7ca661e8b662d71e7996c8225bf48ca5991050eb724d09d9acaa34902651b607",
+      "bytes": 10022,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/ui/animated-theme-toggler.tsx",
+      "sha256": "cd131c320ac8860143f5078008b692464ccba642c6a995749a3779ddc6d71adc",
+      "bytes": 9498,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/ui/button.tsx",
+      "sha256": "4f201726190dcd57addf10310317bb913a4df10c954801fe0931c4e5f53112fa",
+      "bytes": 3361,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/ui/canvas-reveal-effect.tsx",
+      "sha256": "70fc7a49d966e62cd7a726b9b68e10b0fd0fe389adc440ada4bc8d8f0b091889",
+      "bytes": 6624,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/ui/input.tsx",
+      "sha256": "f7d6ecff9a4d631feeaf401c02bb87e26ddb38131c55d15a43b9290747390847",
+      "bytes": 1040,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/ui/slider.tsx",
+      "sha256": "b240e096f68249d66eea4d635737b215a6eac6ead3b3b3c74cbf03f1df479b61",
+      "bytes": 1211,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/ui/sonner.tsx",
+      "sha256": "e153447c1196e959d7883a92bcfb5dc4781922b0d24d927098bb528dcf965237",
+      "bytes": 1365,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/ui/toolbar-panel.tsx",
+      "sha256": "b4329c2f253bbc19b11b2ada7c056ba9c97df87e78b411130b398226e860a489",
+      "bytes": 1192,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/ui/tooltip.tsx",
+      "sha256": "48eff9f518b3827355219239177c5ffdf25533ef48e221861e84a15fa84f0017",
+      "bytes": 4898,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/whiteboard.tsx",
+      "sha256": "04f1c2de1adf13231a322cda63ab16314e30e42ee2b0f9d627e3ff8d68cf6969",
+      "bytes": 20750,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/witgam-panel.tsx",
+      "sha256": "d26e4886f84e80ce674f8967a1cb7879735a1ec72e090245fac76f19f4f448ab",
+      "bytes": 1804,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/writing-section.tsx",
+      "sha256": "a60cf2e089449293fb33c1ce9eb4a36afb09002fc43e2ff2364bb46db043137f",
+      "bytes": 13271,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/writing/cat-journal.module.css",
+      "sha256": "4ce09cd696effc509273ca5a904c372e9daee8326b12b20f445d9f4402e8aaf7",
+      "bytes": 5405,
+      "type": "text",
+      "language": "css"
+    },
+    {
+      "path": "components/writing/cat-name.tsx",
+      "sha256": "91a52c594c51ab65d13a7e53fbbdaf56a3f2ce223536ed617ed72a9ccac1ec97",
+      "bytes": 2068,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/writing/crisis-governance.module.css",
+      "sha256": "836985ed323a91851d47529eef2279b677e8f89e18860a91bc5ab43bb9be81f0",
+      "bytes": 2016,
+      "type": "text",
+      "language": "css"
+    },
+    {
+      "path": "components/writing/crisis-governance.tsx",
+      "sha256": "94d29f5003c7a71e09e68455bd916ceb60aa4ebee7174fde7364f8ba8cd93f0c",
+      "bytes": 3611,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/writing/human-in-the-loop.module.css",
+      "sha256": "15dba79d887a8082133e3ace3124b3cbdc826fa2dbc346d1213f519ff10bc83b",
+      "bytes": 2845,
+      "type": "text",
+      "language": "css"
+    },
+    {
+      "path": "components/writing/human-in-the-loop.tsx",
+      "sha256": "63e4df0b2e686d2c07aada9651a8f8d76c833982d1956666269749f02b76bc4b",
+      "bytes": 2200,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/writing/human-ink.tsx",
+      "sha256": "4c2a8cf5f17d7390431e06bacfabdb6ac5574f82dc7633624fbc9411b6a60ad3",
+      "bytes": 9727,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/writing/i-love-my-cats.tsx",
+      "sha256": "a3e1f5bf240a4521e9a66e4c2d24f9139c71028be06ee010c836122a8a545a5a",
+      "bytes": 8557,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/writing/loader-demo.tsx",
+      "sha256": "44b66caf2f1ce1c16ed3e286f6391cf11f76bd3c42dd430d20df79256c4b9cbc",
+      "bytes": 5830,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/writing/post-assets.tsx",
+      "sha256": "ac017f451f7e059006e828084f7e1e5c2bacdf375cf63bd86a6d6ab973bfad54",
+      "bytes": 3176,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/writing/prose-kit.tsx",
+      "sha256": "aa2d3b8c66c5eb4f4ad5f58d5d56883bc06e58b6491632095651008d0695c609",
+      "bytes": 11485,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/writing/reading-surface.module.css",
+      "sha256": "7c5c02dbe9b886fa2e7c75cc9a4ea905f5b657e275f9bebee1cc66f9a3d2d3df",
+      "bytes": 758,
+      "type": "text",
+      "language": "css"
+    },
+    {
+      "path": "components/writing/video-player.tsx",
+      "sha256": "9507c4754b93b29691faaf109f7f7b851766ee25a93d9d8e5fa4bdd374067c0f",
+      "bytes": 6059,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "components/writing/writing-feed.tsx",
+      "sha256": "008465e08c5ee0d717e95a077689938d5ed5563d2ca926ccc035f8be948283e8",
+      "bytes": 2737,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "eslint.config.mjs",
+      "sha256": "519226a460b4da228eed1c7c54c3f5f9990a49448496134d816d574859caeb78",
+      "bytes": 501,
+      "type": "text",
+      "language": "javascript"
+    },
+    {
+      "path": "hooks/use-keychain-swing.ts",
+      "sha256": "2fd58b5bd75e451aded3ea77b8de719d0ac4e220c128e9f807f41e4e24efeda5",
+      "bytes": 7318,
+      "type": "text",
+      "language": "typescript"
+    },
+    {
+      "path": "hooks/useClickOutside.tsx",
+      "sha256": "a239b751802f4a67e13d962bdf18118f7b24c7806a3f2ab3c41eca199d624445",
+      "bytes": 755,
+      "type": "text",
+      "language": "tsx"
+    },
+    {
+      "path": "hooks/useHoverFocus.ts",
+      "sha256": "2ee9139c5b4b92c5c24185267caf9433ef1b6f96d72290e4504ef517a0ec74f6",
+      "bytes": 2027,
+      "type": "text",
+      "language": "typescript"
+    },
+    {
+      "path": "hooks/useScrollHost.ts",
+      "sha256": "ec7c250aca77220498c0c904d7f1019dac99a9d9453681bc0e7cdb8b49965c1e",
+      "bytes": 918,
+      "type": "text",
+      "language": "typescript"
+    },
+    {
+      "path": "hooks/useSiteSounds.ts",
+      "sha256": "0b86bf0493cdc2033fff0adfa6cc666bf3f1a637b3fc3a91f515c0ea259ea4c3",
+      "bytes": 4456,
+      "type": "text",
+      "language": "typescript"
+    },
+    {
+      "path": "lib/agents.ts",
+      "sha256": "26a1682d00de19ee020332827f3123cdb697a89907a03b1d0c1b5d7d6a0ae5f5",
+      "bytes": 1348,
+      "type": "text",
+      "language": "typescript"
+    },
+    {
+      "path": "lib/design.ts",
+      "sha256": "bcf9e88c503a58c5108feeb17a88cfec2943eec7c3be0646585e91b4f04ddef9",
+      "bytes": 2394,
+      "type": "text",
+      "language": "typescript"
+    },
+    {
+      "path": "lib/exclusive-panel.ts",
+      "sha256": "13012057e34b03440c67fa3dadd9fae7a9e7633d77182711248dd5e36bdeb135",
+      "bytes": 825,
+      "type": "text",
+      "language": "typescript"
+    },
+    {
+      "path": "lib/playground/config.ts",
+      "sha256": "3ba3040702d0034cafd2c60ea1bfa14e1dce92f374bc79ecf8d8543432c0a4b0",
+      "bytes": 2921,
+      "type": "text",
+      "language": "typescript"
+    },
+    {
+      "path": "lib/playground/draw-badge.ts",
+      "sha256": "3d1cff6315a750ea0e3444573bcb87ebdaa6485cbd3c1101dbfc22c5d25c1c9b",
+      "bytes": 8555,
+      "type": "text",
+      "language": "typescript"
+    },
+    {
+      "path": "lib/playground/exports.ts",
+      "sha256": "66b98d4514eb3259051741d9cce558cc3fbc6d713dc4c3066c5879155bf28b97",
+      "bytes": 3550,
+      "type": "text",
+      "language": "typescript"
+    },
+    {
+      "path": "lib/playground/gradient.ts",
+      "sha256": "8bf6ea1217297fc31cb828a930b4436ed66edec1a13d3d7989afc44194477393",
+      "bytes": 6525,
+      "type": "text",
+      "language": "typescript"
+    },
+    {
+      "path": "lib/playground/tools.ts",
+      "sha256": "134aaf86236e78d8d209242a6da0a17e963780ff1f10c03e0f10759773df9633",
+      "bytes": 2560,
+      "type": "text",
+      "language": "typescript"
+    },
+    {
+      "path": "lib/projects.ts",
+      "sha256": "bafd3eeba82f851052830d032bf9d959aaffce9553756ef6e0374a6f65eff408",
+      "bytes": 3681,
+      "type": "text",
+      "language": "typescript"
+    },
+    {
+      "path": "lib/reading.ts",
+      "sha256": "110a3128bcc237e05a9b8510664913c8d8dc879c298e2e2008cee6d59ad3d236",
+      "bytes": 1356,
+      "type": "text",
+      "language": "typescript"
+    },
+    {
+      "path": "lib/site-reset.ts",
+      "sha256": "4e6fc9005d4d7fc6418dd5ab97b9723a8d41e015c9e8fd18d60aefb11c273c2b",
+      "bytes": 128,
+      "type": "text",
+      "language": "typescript"
+    },
+    {
+      "path": "lib/socials.ts",
+      "sha256": "c902e526170cef231e31c8a2a3bb94d040bb4481d17bc9a5f67dcea242dc56e6",
+      "bytes": 805,
+      "type": "text",
+      "language": "typescript"
+    },
+    {
+      "path": "lib/ui-sound.ts",
+      "sha256": "f34bc0ce4a9edabd2ca04e7988affae738f79c5ec13f6f3932686ff2f98c6e84",
+      "bytes": 14611,
+      "type": "text",
+      "language": "typescript"
+    },
+    {
+      "path": "lib/utils.ts",
+      "sha256": "78c0437e504a2fc89836ed92e2d56a4e8027b765d1ba529d62266b18b55e6b1e",
+      "bytes": 214,
+      "type": "text",
+      "language": "typescript"
+    },
+    {
+      "path": "lib/writing.ts",
+      "sha256": "62c74f0dab6c894cb864d7eb92125712b7275a2e4fdcb0cd750e18b41809f83d",
+      "bytes": 2511,
+      "type": "text",
+      "language": "typescript"
+    },
+    {
+      "path": "lib/writing/crisis-governance.json",
+      "sha256": "e5e9d677727646c594d97a35a2a8476eda3031325fe4aae9bee0ff6b92be1343",
+      "bytes": 20924,
+      "type": "text",
+      "language": "json"
+    },
+    {
+      "path": "lib/writing/human-in-the-loop.json",
+      "sha256": "f9591984e177055f4c06c1224791115e29ad0956c068b269d8396cd406f49a5b",
+      "bytes": 4197,
+      "type": "text",
+      "language": "json"
+    },
+    {
+      "path": "next.config.ts",
+      "sha256": "b2a1ec6107bb6467c30bb0ebfb3c4563be04112ba3909836e6158ed665b2018c",
+      "bytes": 2105,
+      "type": "text",
+      "language": "typescript"
+    },
+    {
+      "path": "package.json",
+      "sha256": "ed46aac2e964639860d277bd6db75cfecfc9f783be0f5ef7ea31e17bf6e50953",
+      "bytes": 1460,
+      "type": "text",
+      "language": "json"
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "sha256": "ce50da9ed4685be7ae708125d2acce57269c55333cf0622810ce72fce0284edd",
+      "bytes": 236703,
+      "type": "text",
+      "language": "yaml"
+    },
+    {
+      "path": "pnpm-workspace.yaml",
+      "sha256": "be1316e880567697567d8dd45722e8d9bbd0c660d6e4ce6ee8bac7448850e2a4",
+      "bytes": 61,
+      "type": "text",
+      "language": "yaml"
+    },
+    {
+      "path": "postcss.config.mjs",
+      "sha256": "dfac7ac2d86d326a0e5adb024e7943c181393ed17a5fcb8f0315b24c7da6ddde",
+      "bytes": 94,
+      "type": "text",
+      "language": "javascript"
+    },
+    {
+      "path": "proxy.ts",
+      "sha256": "3dd6ac231bc4b368d75ae7f9342609d2b6e02fde3eb4e33b85686e0e77720085",
+      "bytes": 260,
+      "type": "text",
+      "language": "typescript"
+    },
+    {
+      "path": "public/agents/cypork-still.png",
+      "sha256": "13ea718581b8660975223c6033cdfb1b2148786bb93ec0fd5e707a2013512f02",
+      "bytes": 1318,
+      "type": "image"
+    },
+    {
+      "path": "public/agents/cypork.gif",
+      "sha256": "5f6f1996a6bc8090f988fb44164ae47f6e231dbff3167b4ff62d1b8520a760e8",
+      "bytes": 7310,
+      "type": "image"
+    },
+    {
+      "path": "public/agents/dublo-still.png",
+      "sha256": "455660a6e90333e036e2f72c6f217150efeb7afd1a9c1dd5b82187ecacf4d513",
+      "bytes": 818,
+      "type": "image"
+    },
+    {
+      "path": "public/agents/dublo.gif",
+      "sha256": "540f307bb8f7f601a051be204adb74614901e30c2aa87dc646a8b5bdb226a678",
+      "bytes": 4394,
+      "type": "image"
+    },
+    {
+      "path": "public/agents/hank-still.png",
+      "sha256": "b91c11f98db6716d4e947f967a10834942cda79ab238ab2a29eec46faecaafda",
+      "bytes": 992,
+      "type": "image"
+    },
+    {
+      "path": "public/agents/hank.gif",
+      "sha256": "9fe4af1c553e74eb3cf9e8cb277a6d596649740035efed8d41a194474c9888cc",
+      "bytes": 5922,
+      "type": "image"
+    },
+    {
+      "path": "public/agents/justin-still.png",
+      "sha256": "7c3c66fbaedb3a16ab31af1b473e925c4e875018dca079def6683f62bd33fefe",
+      "bytes": 988,
+      "type": "image"
+    },
+    {
+      "path": "public/agents/justin.gif",
+      "sha256": "4e0fc53c37b9f80572b9117e0f2ae2a75b4ee6f4db110ce938d1044f3232db30",
+      "bytes": 6988,
+      "type": "image"
+    },
+    {
+      "path": "public/agents/knut-still.png",
+      "sha256": "676d141b5b9f7c968528cf3d4f810807d434a72b1adcd3a83b5c0f962eb17f0c",
+      "bytes": 1367,
+      "type": "image"
+    },
+    {
+      "path": "public/agents/knut.gif",
+      "sha256": "5bf3ed798d7421c5612efad8d87bd3bce75177ed3c324bfebbc48753c6635f43",
+      "bytes": 8311,
+      "type": "image"
+    },
+    {
+      "path": "public/agents/nqita-still.png",
+      "sha256": "5ad23d29a8f6c3a35c95276268b1609fcff232fe866b1ffb07d8e41cbeff35ca",
+      "bytes": 1033,
+      "type": "image"
+    },
+    {
+      "path": "public/agents/nqita.gif",
+      "sha256": "1c66bb9b10a89a60f635b5e5188538d13db8e22d91e338a35b95aad7bb36b764",
+      "bytes": 6683,
+      "type": "image"
+    },
+    {
+      "path": "public/agents/yahm-still.png",
+      "sha256": "fa595046b0204da0a8b4733f8478198cbc7935296c07ad0b3dc2d55fffca88c8",
+      "bytes": 631,
+      "type": "image"
+    },
+    {
+      "path": "public/agents/yahm.gif",
+      "sha256": "ef0e23f002934b9fec680f223d550e26402c85276074303edc65eaedfce97337",
+      "bytes": 4003,
+      "type": "image"
+    },
+    {
+      "path": "public/assets/3d/bar.glb",
+      "sha256": "54e30da15b7c170b20cdb111dae4ef39e1ac5e33d4e3f47284269de41712aab3",
+      "bytes": 41552,
+      "type": "binary"
+    },
+    {
+      "path": "public/assets/3d/cube.glb",
+      "sha256": "698c1a34742b6d2eb87ed8d9cfacd36186c00452278dde07666fb5520c0f85a0",
+      "bytes": 14024,
+      "type": "binary"
+    },
+    {
+      "path": "public/assets/3d/lens.glb",
+      "sha256": "b453bf1f0739c9e12352a9b7dad997def5093ebe284356e0dd75932cf3084598",
+      "bytes": 16048,
+      "type": "binary"
+    },
+    {
+      "path": "public/brand/chopsticks.png",
+      "sha256": "1ed553e421204de9f7a5b9c1f604d228746758ccc8e05f5eb216a30fd44bda00",
+      "bytes": 3281817,
+      "type": "image"
+    },
+    {
+      "path": "public/brand/hank-duck.png",
+      "sha256": "0103c7f86040129ffd7231ee1a3cd347cbda8c75d1e6f6393dbcc14efdeaa3f5",
+      "bytes": 143368,
+      "type": "image"
+    },
+    {
+      "path": "public/brand/madhouse-balloon-logo-v1.png",
+      "sha256": "7d75a8c307702703dae9490cd49ff88b788eb7e3e7d28d3579067da7660b7190",
+      "bytes": 1398580,
+      "type": "image"
+    },
+    {
+      "path": "public/brand/madhouse-balloon-logo-v2.png",
+      "sha256": "73a0a649957696f9d24623871ac656bc1c2ee122890bdd2a80bf40bbf3ff1d55",
+      "bytes": 1531972,
+      "type": "image"
+    },
+    {
+      "path": "public/brand/madhouse-balloon-wordmark-v1.png",
+      "sha256": "42c2fabf5a21c64719a3289fa13da73186d021ef4fb5cb2b29d89ce895f99ad9",
+      "bytes": 1366006,
+      "type": "image"
+    },
+    {
+      "path": "public/brand/madhouse-icon.png",
+      "sha256": "1214764353ed5ff77afd59de2cfe63e6aaa2fc90cc27ad48555e16a28e5b8b25",
+      "bytes": 1480376,
+      "type": "image"
+    },
+    {
+      "path": "public/brand/madhouse-whitebg.png",
+      "sha256": "9dcf8f86a776dc9799469c6c96bac2e5f644ebb67c15649ec235e1b9cd4e1d03",
+      "bytes": 415641,
+      "type": "image"
+    },
+    {
+      "path": "public/brand/madhouse.png",
+      "sha256": "5768eb2008342deaba1180c362d72a3b45c6c83b65c7eca67d69355a83cdf478",
+      "bytes": 4034526,
+      "type": "image"
+    },
+    {
+      "path": "public/brand/nqitapa.png",
+      "sha256": "d1d907da6411938d950ffe415735d66acd6a7dea3de751e569eafd8cab04ad1f",
+      "bytes": 258969,
+      "type": "image"
+    },
+    {
+      "path": "public/brand/samuel-memoji.png",
+      "sha256": "ae7c6221b6418c53b8513d73f1ae85e69312f8b14df94ab9d4619111062f2377",
+      "bytes": 2427358,
+      "type": "image"
+    },
+    {
+      "path": "public/brand/samuel-photo.jpg",
+      "sha256": "ee03b719e9f545acfaec336dc20b9d45c0e7e0ed89c5154e39e2221f5f6c9f38",
+      "bytes": 531753,
+      "type": "image"
+    },
+    {
+      "path": "public/brand/samuel.jpg",
+      "sha256": "92f6a91a0ed5a81b85e3ca7b64d632a835160c89e31ce48f3698fd9bb9d9b2e3",
+      "bytes": 677213,
+      "type": "image"
+    },
+    {
+      "path": "public/brand/sandbox.png",
+      "sha256": "b7befc65cb463bd5cd8653ac93e2fbf4613b963c064b84cc8769d1359456434c",
+      "bytes": 2515934,
+      "type": "image"
+    },
+    {
+      "path": "public/design/dynamic-toolbar/color-legible.png",
+      "sha256": "639957ef927d848d7f0ab90e7b65a91a3c05401f5c3222bbe5214a9adc91da1b",
+      "bytes": 452877,
+      "type": "image"
+    },
+    {
+      "path": "public/design/dynamic-toolbar/draw-layers.png",
+      "sha256": "e4f2ac599beafe1aa2516a1c86f2d91b53c68b5005e37ddc757d44164b67a087",
+      "bytes": 180947,
+      "type": "image"
+    },
+    {
+      "path": "public/design/dynamic-toolbar/font-lock.png",
+      "sha256": "83f8c40bc82b0be016b648d2e27c5819395e19ad9d08a2df9c879912e9dd3705",
+      "bytes": 344359,
+      "type": "image"
+    },
+    {
+      "path": "public/design/dynamic-toolbar/island-idle.png",
+      "sha256": "439c2f503152a15298021760ab3fadad76c7fc924aca47e02737bdc1e37d9995",
+      "bytes": 57389,
+      "type": "image"
+    },
+    {
+      "path": "public/design/dynamic-toolbar/island-open.png",
+      "sha256": "abac295a00efa2c25c34cf9ad37389d4b4ce224a55f381ff8b13b0f26e5fc139",
+      "bytes": 42061,
+      "type": "image"
+    },
+    {
+      "path": "public/design/loader-animation/decel.png",
+      "sha256": "dc803ca9d53582b58223c16e1b760364e6240ee4b262af57d7fc6ec1fc0e3ae7",
+      "bytes": 79646,
+      "type": "image"
+    },
+    {
+      "path": "public/design/loader-animation/glitch.png",
+      "sha256": "195f51153242c0f087082efd723e7bc475e66ce6c48018463b927d67d716d2af",
+      "bytes": 18366,
+      "type": "image"
+    },
+    {
+      "path": "public/design/loader-animation/name.png",
+      "sha256": "9211cf161339415a466ce45f51230fbce68eefb15340f160e5077a071b8b6506",
+      "bytes": 16281,
+      "type": "image"
+    },
+    {
+      "path": "public/design/loader-animation/settle.png",
+      "sha256": "c68f0c7626d694a37f64e0776c627c6c6c4971b3f6ff7be63f92df22a4fa6003",
+      "bytes": 20126,
+      "type": "image"
+    },
+    {
+      "path": "public/design/madhouse/madhouse-icon.png",
+      "sha256": "951ea3fdb472d1ed2a1d0b9cd1f88ec2b5fb5af49fd730ca93647ae2ce616270",
+      "bytes": 759680,
+      "type": "image"
+    },
+    {
+      "path": "public/design/madhouse/madhouse-keychain.png",
+      "sha256": "b41026bedfb0ce2ec92e43de7c3266abafc9aa346fd27d488b8008125f6ffe19",
+      "bytes": 4401283,
+      "type": "image"
+    },
+    {
+      "path": "public/design/madhouse/madhouse-redbg.png",
+      "sha256": "5768eb2008342deaba1180c362d72a3b45c6c83b65c7eca67d69355a83cdf478",
+      "bytes": 4034526,
+      "type": "image"
+    },
+    {
+      "path": "public/design/qp/qp-gothic.png",
+      "sha256": "b570a7cc24bd42ba13d13017860947c567288cc499709ea68a94183cf55da685",
+      "bytes": 1646942,
+      "type": "image"
+    },
+    {
+      "path": "public/design/qp/qp-light.jpg",
+      "sha256": "91f5eb3a4fd0075e2352b39c83fd23e0b88164742afc95ba749d55aafe847cfa",
+      "bytes": 147970,
+      "type": "image"
+    },
+    {
+      "path": "public/design/qp/qp-mark.png",
+      "sha256": "7156c3e6189a07e06bac11bd3d86dc11fb436c09a22da54a152a02c9b2c4bcb6",
+      "bytes": 4379824,
+      "type": "image"
+    },
+    {
+      "path": "public/design/witgam-fox/witgam-books.png",
+      "sha256": "8a9bd3a8fc48bbbcd3b91d3813b3b42af4a3edcfd7c58f84bbf197c3db946e58",
+      "bytes": 559350,
+      "type": "image"
+    },
+    {
+      "path": "public/design/witgam-fox/witgam-desk.png",
+      "sha256": "86b4cf1dcebd3be875b6d97422cad65dde9ac4063190c8244881c393aa020b95",
+      "bytes": 737222,
+      "type": "image"
+    },
+    {
+      "path": "public/design/witgam-fox/witgam-head.png",
+      "sha256": "8671ac3381080ca1a60d0e3b0f89fb808d21d254674b95022c23333cad0ef291",
+      "bytes": 1435399,
+      "type": "image"
+    },
+    {
+      "path": "public/design/witgam-fox/witgam-pack.png",
+      "sha256": "e579f010815cf5b437d2dfd71c6d82f6880955c1ca982914a65823d12560d56f",
+      "bytes": 1506752,
+      "type": "image"
+    },
+    {
+      "path": "public/design/witgam-fox/witgam-title.png",
+      "sha256": "9e4afae4bf3018a3efcab6305d7fc85b5cf2ad1c10dbf6b8885257f0be705287",
+      "bytes": 2135133,
+      "type": "image"
+    },
+    {
+      "path": "public/file.svg",
+      "sha256": "2b67812c325c199a02536cdbeea0c593a72f707d323b72ee3e08dbab06753bd4",
+      "bytes": 391,
+      "type": "image"
+    },
+    {
+      "path": "public/fonts/cat-font-source.txt",
+      "sha256": "6157e1ad7d05364e7f67811767a047a744f7b45a753df6d4eb4d8138b3c95ab5",
+      "bytes": 134,
+      "type": "text",
+      "language": "text"
+    },
+    {
+      "path": "public/fonts/cat.woff2",
+      "sha256": "9032495361e03a1ba545dc96c8bbcd08b368a4e46d49abcce777bd630315c6cd",
+      "bytes": 25296,
+      "type": "binary"
+    },
+    {
+      "path": "public/globe.svg",
+      "sha256": "b614b9bf183925957661ac851498fe1d8029fd43a62fbfed86f9e2624a57e7cf",
+      "bytes": 1035,
+      "type": "image"
+    },
+    {
+      "path": "public/globe/earth-blue-marble.jpg",
+      "sha256": "228deba2e4b600146bdcb6cfa359b8ead6aacc2b1c13550a29cd82824cfa1c01",
+      "bytes": 1461877,
+      "type": "image"
+    },
+    {
+      "path": "public/globe/earth-topology.png",
+      "sha256": "839b12da2e4dd346b256cebae72e10c479a102c8980a22084c41275e4b9a0e12",
+      "bytes": 378243,
+      "type": "image"
+    },
+    {
+      "path": "public/next.svg",
+      "sha256": "55995dfad6ecb4945a1e856ddca03c5e16aa5bf13fd21b4df6a74ae79357bcfc",
+      "bytes": 1375,
+      "type": "image"
+    },
+    {
+      "path": "public/oneko.png",
+      "sha256": "07fff87cb2b16862ed56ed76872f6d8ecd7fe9aac14ca134430c6ec671f2ac07",
+      "bytes": 6407,
+      "type": "image"
+    },
+    {
+      "path": "public/reading/aisnakeoil.png",
+      "sha256": "bc4a286c59349b6c20e8b39375e056ec4a0f61da66fffe520efeb0d512b3cc64",
+      "bytes": 179146,
+      "type": "image"
+    },
+    {
+      "path": "public/reading/reading.gif",
+      "sha256": "ce6fa6df4767ced751bd99538b0511a5c5255d4ec8a65c921210a8fd291eaa7e",
+      "bytes": 5226099,
+      "type": "image"
+    },
+    {
+      "path": "public/reading/worldwarz-cover.jpg",
+      "sha256": "b50425059ca9706eb32b85be25c6e24a013452fce719d61f46a8223018c473bb",
+      "bytes": 116373,
+      "type": "image"
+    },
+    {
+      "path": "public/vercel.svg",
+      "sha256": "f081337b2fee635b455b63275406a3e7f39d6a014e25ad90dab5a67e62a12ac4",
+      "bytes": 128,
+      "type": "image"
+    },
+    {
+      "path": "public/video/site-intro.mp4",
+      "sha256": "bb56d4c10bd1968165e02db0a612a135d8fd37c8a1191f464decf423ee658d70",
+      "bytes": 2178677,
+      "type": "video"
+    },
+    {
+      "path": "public/welcome/memoji.gif",
+      "sha256": "d77a3e85ac8e8e2b2221cad644d8e682a372f4beb9862604d5ea1502ae3ecc6c",
+      "bytes": 580556,
+      "type": "image"
+    },
+    {
+      "path": "public/welcome/memoji.png",
+      "sha256": "ef4caad2cf04e085b9df9eb578c6b50b1a21772023fccfca0b7f99b9d1c42748",
+      "bytes": 417341,
+      "type": "image"
+    },
+    {
+      "path": "public/window.svg",
+      "sha256": "644768c4aaeb4767bce293344eeb0c125fb804a94d801440424072202d85e3a1",
+      "bytes": 385,
+      "type": "image"
+    },
+    {
+      "path": "public/writing/chi-chi/chi-chi-bed.jpg",
+      "sha256": "792f3889ef9d94eb5800ea34a3c1f7ec5c708ec70eed89575cfe25d45941d686",
+      "bytes": 342307,
+      "type": "image"
+    },
+    {
+      "path": "public/writing/chi-chi/chi-chi-cat-tree.jpg",
+      "sha256": "95c90812eec21ba06c594f1f45c9c4ef8479bda6302f4bf405c474c24e53e320",
+      "bytes": 573767,
+      "type": "image"
+    },
+    {
+      "path": "public/writing/chi-chi/chi-chi-rooftop.jpg",
+      "sha256": "3a3a0a7edd5c2f41c8da94a68e2d9d0d2fb862de1add5a9ec9a4629b43b3cd67",
+      "bytes": 703316,
+      "type": "image"
+    },
+    {
+      "path": "public/writing/chi-chi/chi-chi-sunbeam.jpg",
+      "sha256": "2eb83e8cac51f69978174f7b3e79a493c3e65fa37616a838e1772758e7d811d8",
+      "bytes": 5052176,
+      "type": "image"
+    },
+    {
+      "path": "public/writing/chi-chi/chi-chi-video-2-poster.jpg",
+      "sha256": "4ed8fdea9a29519996e1ea75a36b260f4fcfb70ba9863bf1ec0b994123e78b95",
+      "bytes": 21120,
+      "type": "image"
+    },
+    {
+      "path": "public/writing/chi-chi/chi-chi-video-2.gif",
+      "sha256": "cf64c570ba1db956e034207f57aa5c2e57013e70ac738bb81b14ef21f02b2ee5",
+      "bytes": 1790124,
+      "type": "image"
+    },
+    {
+      "path": "public/writing/chi-chi/chi-chi-video-2.mov",
+      "sha256": "3ead58baa57b6779f555305b25f84e1de723dafa61fbb61080f19b8a67b7889e",
+      "bytes": 2359367,
+      "type": "video"
+    },
+    {
+      "path": "public/writing/chi-chi/chi-chi-video-poster.jpg",
+      "sha256": "ead475f19e8772d3da4496d77ae07f9470d963f140295595f85cc3a008a9d076",
+      "bytes": 87265,
+      "type": "image"
+    },
+    {
+      "path": "public/writing/chi-chi/chi-chi-video.gif",
+      "sha256": "79bf74812b31868d9db62af8af5fa8ffde26155b8021a7ee4e93e770550dc65d",
+      "bytes": 6253144,
+      "type": "image"
+    },
+    {
+      "path": "public/writing/chi-chi/chi-chi-video.mp4",
+      "sha256": "cf49bfd9c8bb6bf1e2601dbf797ab70d8e65773c8cb8ebe16dae0b060b2e3ed2",
+      "bytes": 5052118,
+      "type": "video"
+    },
+    {
+      "path": "public/writing/chi-chi/chi-chi-window.jpg",
+      "sha256": "955795dbc5aa5e6b5381dd955d2684f78c1a529c09af0a82e450febae641d237",
+      "bytes": 795764,
+      "type": "image"
+    },
+    {
+      "path": "public/writing/chi-chi/woto-woto-bed.jpg",
+      "sha256": "2a781c685de7dcd53eaa272b8866aa7cd1951c18a48d0773fed32f596165362d",
+      "bytes": 702593,
+      "type": "image"
+    },
+    {
+      "path": "public/writing/chi-chi/woto-woto-face.jpg",
+      "sha256": "8846acdbed7f9a65d560f1a845b191e12f078d2b80c06e4819e5b91a05d8e0b2",
+      "bytes": 1028407,
+      "type": "image"
+    },
+    {
+      "path": "public/writing/chi-chi/woto-woto-lap.jpg",
+      "sha256": "7bdca5a4cfcb9182c6c9d34773149c03f045bb3317d71d2bb3e727c5bd98e310",
+      "bytes": 259966,
+      "type": "image"
+    },
+    {
+      "path": "public/writing/chi-chi/woto-woto-video-poster.jpg",
+      "sha256": "6445433e533226fabf2db6b098c24f7025f9a1b88d84577f045f10b397223f35",
+      "bytes": 41517,
+      "type": "image"
+    },
+    {
+      "path": "public/writing/chi-chi/woto-woto-video.gif",
+      "sha256": "c74305aa8476c37796ada0299c4cc1cb7a47e1054e6d485f5e1c0d3b6e685678",
+      "bytes": 2543502,
+      "type": "image"
+    },
+    {
+      "path": "public/writing/chi-chi/woto-woto-video.mov",
+      "sha256": "035c0d1bbea2035ddff33c589d978a5f7d95d7e0513c084f97e7c1fa58980c1e",
+      "bytes": 11606352,
+      "type": "video"
+    },
+    {
+      "path": "public/writing/chi-chi/woto-woto-window.jpg",
+      "sha256": "a73a9f34ff0c82815760d3b7f6f4ec325934ffb2447f905c8c9dc4c3d681c1b4",
+      "bytes": 834795,
+      "type": "image"
+    },
+    {
+      "path": "public/writing/crisis-governance/world-war-z.jpg",
+      "sha256": "c3f0ba4769f9a53e851699632ff8b540af2a8892ad825724192861f1041a9752",
+      "bytes": 159148,
+      "type": "image"
+    },
+    {
+      "path": "public/writing/crisis-governance/zone-one.jpg",
+      "sha256": "1dcd33ac4e2dfb7ed4a5418b60da294ff121ec5161735f521681688f700cc05a",
+      "bytes": 28037,
+      "type": "image"
+    },
+    {
+      "path": "public/writing/human-in-the-loop/choice.svg",
+      "sha256": "2a451429c16505c2fb4816a1b03319e3155de106f73e026b12af862f7d02922a",
+      "bytes": 373,
+      "type": "image"
+    },
+    {
+      "path": "public/writing/human-in-the-loop/line-cover.svg",
+      "sha256": "2a3a69b8fe666590c3a55cb3d7825a8a930442d93b06e9f9ee00de5290097d2c",
+      "bytes": 593,
+      "type": "image"
+    },
+    {
+      "path": "public/writing/human-in-the-loop/loop.svg",
+      "sha256": "9ff76d9dd12b7110913403e960545c5d226b68b28c52cd0e5e9e5c4b7c5aceca",
+      "bytes": 273,
+      "type": "image"
+    },
+    {
+      "path": "public/writing/human-in-the-loop/voice.svg",
+      "sha256": "32d85534305335450ca9324da68ecb16542873f7d3b01e7775abffc2c384b61e",
+      "bytes": 350,
+      "type": "image"
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "be18523b23b78b6e1a876ddd107d330f0168bddf09d751b57e0b5edce69c66f3",
+      "bytes": 666,
+      "type": "text",
+      "language": "json"
+    },
+    {
+      "path": "types/poly-decomp.d.ts",
+      "sha256": "303e58c4d320a1debd0ac3f1a9426df03e828c4b7cd7706a92deeecfee7ef590",
+      "bytes": 30,
+      "type": "text",
+      "language": "typescript"
+    },
+    {
+      "path": "utils/calculate-position.ts",
+      "sha256": "cb9d64ac050281e75bced5225d03fd6a2547de9584807fa95adba0d0e4b11836",
+      "bytes": 504,
+      "type": "text",
+      "language": "typescript"
+    },
+    {
+      "path": "utils/svg-path-to-vertices.ts",
+      "sha256": "044a0500cacff7891f777b3f94f39d038387b2a21350f934338954a28dc4dcff",
+      "bytes": 1095,
+      "type": "text",
+      "language": "typescript"
+    }
+  ],
+  "components": [
+    {
+      "id": "agent-roster",
+      "name": "Agent Roster",
+      "path": "components/agent-roster.tsx",
+      "exports": [
+        "AgentRosterFace"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/agent-roster.tsx",
+        "components/brand/pixel-wordmark.tsx",
+        "eslint.config.mjs",
+        "lib/agents.ts",
+        "lib/site-reset.ts",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/agents/cypork.gif",
+        "public/agents/dublo.gif",
+        "public/agents/hank.gif",
+        "public/agents/justin.gif",
+        "public/agents/knut.gif",
+        "public/agents/nqita.gif",
+        "public/agents/yahm.gif",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "home",
+      "previewPath": "/",
+      "packageFileCount": 33,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /agents/cypork.gif",
+          "Referenced asset: /agents/dublo.gif",
+          "Referenced asset: /agents/hank.gif",
+          "Referenced asset: /agents/justin.gif",
+          "Referenced asset: /agents/knut.gif",
+          "Referenced asset: /agents/nqita.gif",
+          "Referenced asset: /agents/yahm.gif",
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "background-effects",
+      "name": "Background Effects",
+      "path": "components/background-effects.tsx",
+      "exports": [
+        "BackgroundEffects",
+        "EFFECTS",
+        "EffectId"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/background-effects.tsx",
+        "eslint.config.mjs",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "chrome",
+      "previewPath": "/",
+      "packageFileCount": 22,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "brand--cat-mark",
+      "name": "Cat Mark",
+      "path": "components/brand/cat-mark.tsx",
+      "exports": [
+        "CatMark"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/brand/cat-mark.tsx",
+        "eslint.config.mjs",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "chrome",
+      "previewPath": "/",
+      "packageFileCount": 22,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "brand--chopsticks-wordmark",
+      "name": "Chopsticks Wordmark",
+      "path": "components/brand/chopsticks-wordmark.tsx",
+      "exports": [
+        "ChopsticksWordmark"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/brand/chopsticks-wordmark.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "home",
+      "previewPath": "/",
+      "packageFileCount": 23,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "brand--clain-wordmark",
+      "name": "Clain Wordmark",
+      "path": "components/brand/clain-wordmark.tsx",
+      "exports": [
+        "ClainLogo",
+        "ClainWordmark"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/brand/clain-wordmark.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "home",
+      "previewPath": "/",
+      "packageFileCount": 23,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "brand--components-wordmark",
+      "name": "Components Wordmark",
+      "path": "components/brand/components-wordmark.tsx",
+      "exports": [
+        "ComponentsWordmark"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/brand/components-wordmark.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "home",
+      "previewPath": "/",
+      "packageFileCount": 23,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "brand--design-wordmark",
+      "name": "Design Wordmark",
+      "path": "components/brand/design-wordmark.tsx",
+      "exports": [
+        "DesignWordmark"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/brand/design-wordmark.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "design",
+      "previewPath": "/#design",
+      "packageFileCount": 23,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "brand--flags",
+      "name": "Flags",
+      "path": "components/brand/flags.tsx",
+      "exports": [
+        "Flags"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/brand/flags.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "home",
+      "previewPath": "/",
+      "packageFileCount": 23,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "brand--ig-gradient",
+      "name": "Ig Gradient",
+      "path": "components/brand/ig-gradient.tsx",
+      "exports": [
+        "IgGradientDefs"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/brand/ig-gradient.tsx",
+        "eslint.config.mjs",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "chrome",
+      "previewPath": "/",
+      "packageFileCount": 22,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "brand--just-for-fun-wordmark",
+      "name": "Just For Fun Wordmark",
+      "path": "components/brand/just-for-fun-wordmark.tsx",
+      "exports": [
+        "JustForFunWordmark"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/brand/just-for-fun-wordmark.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "source",
+      "previewPath": "/",
+      "packageFileCount": 23,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "brand--madhouse-keychain",
+      "name": "Madhouse Keychain",
+      "path": "components/brand/madhouse-keychain.tsx",
+      "exports": [
+        "ChainLink",
+        "Keyring",
+        "MadhouseCharm",
+        "MadhouseKeychain"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/brand/madhouse-keychain.tsx",
+        "eslint.config.mjs",
+        "hooks/use-keychain-swing.ts",
+        "lib/site-reset.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/brand/madhouse-balloon-logo-v2.png",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "home",
+      "previewPath": "/",
+      "packageFileCount": 25,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /brand/madhouse-balloon-logo-v2.png",
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "brand--madhouse-wordmark",
+      "name": "Madhouse Wordmark",
+      "path": "components/brand/madhouse-wordmark.tsx",
+      "exports": [
+        "MadhouseWordmark"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/brand/madhouse-wordmark.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/brand/madhouse-balloon-wordmark-v1.png",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "home",
+      "previewPath": "/",
+      "packageFileCount": 24,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /brand/madhouse-balloon-wordmark-v1.png",
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "brand--pixel-wordmark",
+      "name": "Pixel Wordmark",
+      "path": "components/brand/pixel-wordmark.tsx",
+      "exports": [
+        "PIXEL_PALS_COLORS",
+        "PixelWordmark",
+        "pixelFont"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/brand/pixel-wordmark.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "home",
+      "previewPath": "/",
+      "packageFileCount": 23,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "brand--projects-wordmark",
+      "name": "Projects Wordmark",
+      "path": "components/brand/projects-wordmark.tsx",
+      "exports": [
+        "ProjectsWordmark"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/brand/projects-wordmark.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "projects",
+      "previewPath": "/#projects",
+      "packageFileCount": 23,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "brand--samuel-ui-wordmark",
+      "name": "Samuel Ui Wordmark",
+      "path": "components/brand/samuel-ui-wordmark.tsx",
+      "exports": [
+        "SamuelUIWordmark"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/brand/samuel-ui-wordmark.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "home",
+      "previewPath": "/",
+      "packageFileCount": 23,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "brand--sandbox-wordmark",
+      "name": "Sandbox Wordmark",
+      "path": "components/brand/sandbox-wordmark.tsx",
+      "exports": [
+        "SandboxWordmark"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/brand/sandbox-wordmark.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "home",
+      "previewPath": "/",
+      "packageFileCount": 23,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "brand--social-dock",
+      "name": "Social Dock",
+      "path": "components/brand/social-dock.tsx",
+      "exports": [
+        "SocialDock"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/brand/social-dock.tsx",
+        "components/ui/tooltip.tsx",
+        "eslint.config.mjs",
+        "lib/socials.ts",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "home",
+      "previewPath": "/",
+      "packageFileCount": 25,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "brand--wok-logo",
+      "name": "Wok Logo",
+      "path": "components/brand/wok-logo.tsx",
+      "exports": [
+        "WokLogo"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/brand/wok-logo.tsx",
+        "eslint.config.mjs",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "home",
+      "previewPath": "/",
+      "packageFileCount": 22,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "brand--writing-wordmark",
+      "name": "Writing Wordmark",
+      "path": "components/brand/writing-wordmark.tsx",
+      "exports": [
+        "WritingWordmark"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/brand/writing-wordmark.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "home",
+      "previewPath": "/",
+      "packageFileCount": 23,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "cat-cursor",
+      "name": "Cat Cursor",
+      "path": "components/cat-cursor.tsx",
+      "exports": [
+        "CatCursor"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/cat-cursor.tsx",
+        "eslint.config.mjs",
+        "hooks/useScrollHost.ts",
+        "lib/ui-sound.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "public/oneko.png",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "chrome",
+      "previewPath": "/",
+      "packageFileCount": 25,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2",
+          "Referenced asset: /oneko.png"
+        ]
+      }
+    },
+    {
+      "id": "components-panel-editor",
+      "name": "Components Panel Editor",
+      "path": "components/components-panel-editor.tsx",
+      "exports": [
+        "ComponentsEditorCard",
+        "DEFAULT_PANEL",
+        "Fill",
+        "PanelState"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/components-panel-editor.tsx",
+        "components/notification.tsx",
+        "components/toolbar-support/aurora.tsx",
+        "components/toolbar-support/bubble-field.tsx",
+        "components/toolbar-support/hue-slider.tsx",
+        "eslint.config.mjs",
+        "hooks/useScrollHost.ts",
+        "lib/site-reset.ts",
+        "lib/ui-sound.ts",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/brand/samuel-memoji.png",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "home",
+      "previewPath": "/",
+      "packageFileCount": 31,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /brand/samuel-memoji.png",
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "design-section",
+      "name": "Design Section",
+      "path": "components/design-section.tsx",
+      "exports": [
+        "DesignSection"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/background-effects.tsx",
+        "components/brand/design-wordmark.tsx",
+        "components/brand/samuel-ui-wordmark.tsx",
+        "components/design-section.tsx",
+        "components/design/design-assets.tsx",
+        "components/design/design-bodies.tsx",
+        "components/design/dynamic-toolbar-demo.tsx",
+        "components/design/qp-dither.tsx",
+        "components/design/web-haptics-demo.tsx",
+        "components/loading-screen.tsx",
+        "components/notification.tsx",
+        "components/post-overlay-shell.tsx",
+        "components/reveal.tsx",
+        "components/ui/animated-theme-toggler.tsx",
+        "components/ui/toolbar-panel.tsx",
+        "components/ui/tooltip.tsx",
+        "components/writing/loader-demo.tsx",
+        "components/writing/prose-kit.tsx",
+        "eslint.config.mjs",
+        "hooks/useHoverFocus.ts",
+        "lib/design.ts",
+        "lib/ui-sound.ts",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/brand/samuel-memoji.png",
+        "public/design/qp/qp-gothic.png",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "design",
+      "previewPath": "/#design",
+      "packageFileCount": 45,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /brand/samuel-memoji.png",
+          "Referenced asset: /design/qp/qp-gothic.png",
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "design--design-assets",
+      "name": "Design Assets",
+      "path": "components/design/design-assets.tsx",
+      "exports": [
+        "DesignAssets"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/design/design-assets.tsx",
+        "eslint.config.mjs",
+        "lib/design.ts",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "design",
+      "previewPath": "/#design",
+      "packageFileCount": 24,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "design--design-bodies",
+      "name": "Design Bodies",
+      "path": "components/design/design-bodies.tsx",
+      "exports": [
+        "DESIGN_BODIES"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/background-effects.tsx",
+        "components/brand/samuel-ui-wordmark.tsx",
+        "components/design/design-bodies.tsx",
+        "components/design/dynamic-toolbar-demo.tsx",
+        "components/design/web-haptics-demo.tsx",
+        "components/loading-screen.tsx",
+        "components/notification.tsx",
+        "components/ui/animated-theme-toggler.tsx",
+        "components/ui/toolbar-panel.tsx",
+        "components/ui/tooltip.tsx",
+        "components/writing/loader-demo.tsx",
+        "components/writing/prose-kit.tsx",
+        "eslint.config.mjs",
+        "lib/ui-sound.ts",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/brand/samuel-memoji.png",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "design",
+      "previewPath": "/#design",
+      "packageFileCount": 36,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /brand/samuel-memoji.png",
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "design--dynamic-toolbar-demo",
+      "name": "Dynamic Toolbar Demo",
+      "path": "components/design/dynamic-toolbar-demo.tsx",
+      "exports": [
+        "DynamicToolbarDemo"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/background-effects.tsx",
+        "components/design/dynamic-toolbar-demo.tsx",
+        "components/ui/animated-theme-toggler.tsx",
+        "components/ui/toolbar-panel.tsx",
+        "components/ui/tooltip.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "design",
+      "previewPath": "/#design",
+      "packageFileCount": 27,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "design--qp-dither",
+      "name": "Qp Dither",
+      "path": "components/design/qp-dither.tsx",
+      "exports": [
+        "QpDither"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/design/qp-dither.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/design/qp/qp-gothic.png",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "design",
+      "previewPath": "/#design",
+      "packageFileCount": 24,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /design/qp/qp-gothic.png",
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "design--web-haptics-demo",
+      "name": "Web Haptics Demo",
+      "path": "components/design/web-haptics-demo.tsx",
+      "exports": [
+        "WebHapticsGrid",
+        "WebHapticsHoverNubs",
+        "WebHapticsPlayground"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/design/web-haptics-demo.tsx",
+        "components/notification.tsx",
+        "eslint.config.mjs",
+        "lib/ui-sound.ts",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/brand/samuel-memoji.png",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "design",
+      "previewPath": "/#design",
+      "packageFileCount": 26,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /brand/samuel-memoji.png",
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "discontinued-stamp",
+      "name": "Discontinued Stamp",
+      "path": "components/discontinued-stamp.tsx",
+      "exports": [
+        "DiscontinuedStamp"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/discontinued-stamp.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "home",
+      "previewPath": "/",
+      "packageFileCount": 23,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "fancy--physics--gravity",
+      "name": "Gravity",
+      "path": "components/fancy/physics/gravity.tsx",
+      "exports": [
+        "GravityRef",
+        "MatterBody",
+        "default"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/fancy/physics/gravity.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts",
+        "utils/calculate-position.ts",
+        "utils/svg-path-to-vertices.ts"
+      ],
+      "context": "source",
+      "previewPath": "/",
+      "packageFileCount": 25,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "free-tag",
+      "name": "Free Tag",
+      "path": "components/free-tag.tsx",
+      "exports": [
+        "FreeTag"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/free-tag.tsx",
+        "eslint.config.mjs",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "home",
+      "previewPath": "/",
+      "packageFileCount": 22,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "loading-screen",
+      "name": "Loading Screen",
+      "path": "components/loading-screen.tsx",
+      "exports": [
+        "BAR_ENTRANCE",
+        "BAR_FILL",
+        "BAR_FILL_DURATION",
+        "EASE_OUT",
+        "GLITCH_FACES",
+        "GLITCH_SWAPS",
+        "INTER",
+        "LIFT",
+        "LoaderAmbient",
+        "LoadingScreen",
+        "MARK_INTRO",
+        "MAX_DELAY",
+        "MIN_DELAY",
+        "MarkState",
+        "NAME_DWELLS",
+        "NAME_HOLD",
+        "NAME_TEXT",
+        "NAME_TYPE_DURATION",
+        "PROGRESS_SEED",
+        "Phase",
+        "REDUCED_BAR_FILL",
+        "REST_MARK",
+        "SETTLE_HOLD",
+        "SETTLE_SCALE_EASE",
+        "SLAM_BLUR",
+        "SLAM_DURATION",
+        "SLAM_EASE",
+        "SLAM_HOLD",
+        "SLAM_SCALE",
+        "WELCOME_HOLD",
+        "WORD_DELAYS",
+        "barFillStyle",
+        "markStyle",
+        "useLoaderTimeline"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/loading-screen.tsx",
+        "eslint.config.mjs",
+        "lib/ui-sound.ts",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "chrome",
+      "previewPath": "/",
+      "packageFileCount": 24,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "madhouse-panel",
+      "name": "Madhouse Panel",
+      "path": "components/madhouse-panel.tsx",
+      "exports": [
+        "MadhousePanel"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/brand/madhouse-keychain.tsx",
+        "components/brand/madhouse-wordmark.tsx",
+        "components/madhouse-panel.tsx",
+        "eslint.config.mjs",
+        "hooks/use-keychain-swing.ts",
+        "lib/site-reset.ts",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/brand/madhouse-balloon-logo-v2.png",
+        "public/brand/madhouse-balloon-wordmark-v1.png",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "home",
+      "previewPath": "/",
+      "packageFileCount": 29,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /brand/madhouse-balloon-logo-v2.png",
+          "Referenced asset: /brand/madhouse-balloon-wordmark-v1.png",
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "mobile-scale",
+      "name": "Mobile Scale",
+      "path": "components/mobile-scale.tsx",
+      "exports": [
+        "MobileScale"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/mobile-scale.tsx",
+        "eslint.config.mjs",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "chrome",
+      "previewPath": "/",
+      "packageFileCount": 22,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "motion-primitives--cursor",
+      "name": "Cursor",
+      "path": "components/motion-primitives/cursor.tsx",
+      "exports": [
+        "Cursor",
+        "CursorProps"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/motion-primitives/cursor.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "source",
+      "previewPath": "/",
+      "packageFileCount": 23,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "motion-primitives--morphing-dialog",
+      "name": "Morphing Dialog",
+      "path": "components/motion-primitives/morphing-dialog.tsx",
+      "exports": [
+        "MorphingDialog",
+        "MorphingDialogClose",
+        "MorphingDialogCloseProps",
+        "MorphingDialogContainer",
+        "MorphingDialogContainerProps",
+        "MorphingDialogContent",
+        "MorphingDialogContentProps",
+        "MorphingDialogContextType",
+        "MorphingDialogDescription",
+        "MorphingDialogDescriptionProps",
+        "MorphingDialogImage",
+        "MorphingDialogImageProps",
+        "MorphingDialogProps",
+        "MorphingDialogProviderProps",
+        "MorphingDialogSubtitle",
+        "MorphingDialogSubtitleProps",
+        "MorphingDialogTitle",
+        "MorphingDialogTitleProps",
+        "MorphingDialogTrigger",
+        "MorphingDialogTriggerProps"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/motion-primitives/morphing-dialog.tsx",
+        "eslint.config.mjs",
+        "hooks/useClickOutside.tsx",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "home",
+      "previewPath": "/",
+      "packageFileCount": 24,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "notification",
+      "name": "Notification",
+      "path": "components/notification.tsx",
+      "exports": [
+        "notify"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/notification.tsx",
+        "eslint.config.mjs",
+        "lib/ui-sound.ts",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/brand/samuel-memoji.png",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "home",
+      "previewPath": "/",
+      "packageFileCount": 25,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /brand/samuel-memoji.png",
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "overlay-controls",
+      "name": "Overlay Controls",
+      "path": "components/overlay-controls.tsx",
+      "exports": [
+        "OverlayControls"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/overlay-controls.tsx",
+        "components/post-overlay-shell.tsx",
+        "eslint.config.mjs",
+        "hooks/useScrollHost.ts",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "chrome",
+      "previewPath": "/",
+      "packageFileCount": 25,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "playground--gradient-playground",
+      "name": "Gradient Playground",
+      "path": "components/playground/gradient-playground.tsx",
+      "exports": [
+        "default"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/notification.tsx",
+        "components/playground/gradient-playground.tsx",
+        "components/ui/button.tsx",
+        "components/ui/slider.tsx",
+        "eslint.config.mjs",
+        "lib/playground/gradient.ts",
+        "lib/ui-sound.ts",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/brand/samuel-memoji.png",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "sandbox",
+      "previewPath": "/sandbox",
+      "packageFileCount": 29,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /brand/samuel-memoji.png",
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "playground--lanyard-scene",
+      "name": "Lanyard Scene",
+      "path": "components/playground/lanyard-scene.tsx",
+      "exports": [
+        "LanyardScene"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/playground/lanyard-scene.tsx",
+        "eslint.config.mjs",
+        "lib/playground/config.ts",
+        "lib/playground/draw-badge.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "sandbox",
+      "previewPath": "/sandbox",
+      "packageFileCount": 24,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "playground--playground",
+      "name": "Playground",
+      "path": "components/playground/playground.tsx",
+      "exports": [
+        "default"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/notification.tsx",
+        "components/playground/lanyard-scene.tsx",
+        "components/playground/playground.tsx",
+        "components/playground/scenes.ts",
+        "components/playground/ticket-scene.tsx",
+        "components/ui/button.tsx",
+        "components/ui/input.tsx",
+        "eslint.config.mjs",
+        "lib/playground/config.ts",
+        "lib/playground/draw-badge.ts",
+        "lib/playground/exports.ts",
+        "lib/playground/tools.ts",
+        "lib/ui-sound.ts",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/brand/samuel-memoji.png",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "sandbox",
+      "previewPath": "/sandbox",
+      "packageFileCount": 35,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /brand/samuel-memoji.png",
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "playground--sandbox-experience",
+      "name": "Sandbox Experience",
+      "path": "components/playground/sandbox-experience.tsx",
+      "exports": [
+        "SandboxExperience"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/playground/sandbox-experience.tsx",
+        "components/reveal.tsx",
+        "eslint.config.mjs",
+        "lib/playground/config.ts",
+        "lib/playground/tools.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "sandbox",
+      "previewPath": "/sandbox",
+      "packageFileCount": 25,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "playground--sandbox-stage",
+      "name": "Sandbox Stage",
+      "path": "components/playground/sandbox-stage.tsx",
+      "exports": [
+        "SandboxStage"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/notification.tsx",
+        "components/playground/gradient-playground.tsx",
+        "components/playground/lanyard-scene.tsx",
+        "components/playground/playground.tsx",
+        "components/playground/sandbox-stage.tsx",
+        "components/playground/scenes.ts",
+        "components/playground/ticket-scene.tsx",
+        "components/ui/button.tsx",
+        "components/ui/input.tsx",
+        "components/ui/slider.tsx",
+        "eslint.config.mjs",
+        "lib/playground/config.ts",
+        "lib/playground/draw-badge.ts",
+        "lib/playground/exports.ts",
+        "lib/playground/gradient.ts",
+        "lib/playground/tools.ts",
+        "lib/ui-sound.ts",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/brand/samuel-memoji.png",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "sandbox",
+      "previewPath": "/sandbox",
+      "packageFileCount": 39,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /brand/samuel-memoji.png",
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "playground--ticket-scene",
+      "name": "Ticket Scene",
+      "path": "components/playground/ticket-scene.tsx",
+      "exports": [
+        "TicketScene"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/playground/ticket-scene.tsx",
+        "eslint.config.mjs",
+        "lib/playground/config.ts",
+        "lib/playground/draw-badge.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "sandbox",
+      "previewPath": "/sandbox",
+      "packageFileCount": 24,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "post-overlay-shell",
+      "name": "Post Overlay Shell",
+      "path": "components/post-overlay-shell.tsx",
+      "exports": [
+        "OverlayControl",
+        "PostOverlayShell"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/post-overlay-shell.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "chrome",
+      "previewPath": "/",
+      "packageFileCount": 23,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "projects-grid",
+      "name": "Projects Grid",
+      "path": "components/projects-grid.tsx",
+      "exports": [
+        "ProjectsGrid"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/agent-roster.tsx",
+        "components/brand/chopsticks-wordmark.tsx",
+        "components/brand/clain-wordmark.tsx",
+        "components/brand/components-wordmark.tsx",
+        "components/brand/madhouse-keychain.tsx",
+        "components/brand/madhouse-wordmark.tsx",
+        "components/brand/pixel-wordmark.tsx",
+        "components/brand/projects-wordmark.tsx",
+        "components/brand/sandbox-wordmark.tsx",
+        "components/brand/wok-logo.tsx",
+        "components/components-panel-editor.tsx",
+        "components/design/qp-dither.tsx",
+        "components/discontinued-stamp.tsx",
+        "components/free-tag.tsx",
+        "components/madhouse-panel.tsx",
+        "components/motion-primitives/morphing-dialog.tsx",
+        "components/notification.tsx",
+        "components/projects-grid.tsx",
+        "components/qp-dither-panel.tsx",
+        "components/reveal.tsx",
+        "components/toolbar-support/aurora.tsx",
+        "components/toolbar-support/bubble-field.tsx",
+        "components/toolbar-support/hue-slider.tsx",
+        "components/ui/button.tsx",
+        "components/witgam-panel.tsx",
+        "eslint.config.mjs",
+        "hooks/use-keychain-swing.ts",
+        "hooks/useClickOutside.tsx",
+        "hooks/useScrollHost.ts",
+        "lib/agents.ts",
+        "lib/projects.ts",
+        "lib/site-reset.ts",
+        "lib/socials.ts",
+        "lib/ui-sound.ts",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/agents/cypork.gif",
+        "public/agents/dublo.gif",
+        "public/agents/hank.gif",
+        "public/agents/justin.gif",
+        "public/agents/knut.gif",
+        "public/agents/nqita.gif",
+        "public/agents/yahm.gif",
+        "public/brand/chopsticks.png",
+        "public/brand/madhouse-balloon-logo-v2.png",
+        "public/brand/madhouse-balloon-wordmark-v1.png",
+        "public/brand/samuel-memoji.png",
+        "public/brand/sandbox.png",
+        "public/design/qp/qp-gothic.png",
+        "public/design/witgam-fox/witgam-books.png",
+        "public/design/witgam-fox/witgam-desk.png",
+        "public/design/witgam-fox/witgam-head.png",
+        "public/design/witgam-fox/witgam-title.png",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "projects",
+      "previewPath": "/#projects",
+      "packageFileCount": 72,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /agents/cypork.gif",
+          "Referenced asset: /agents/dublo.gif",
+          "Referenced asset: /agents/hank.gif",
+          "Referenced asset: /agents/justin.gif",
+          "Referenced asset: /agents/knut.gif",
+          "Referenced asset: /agents/nqita.gif",
+          "Referenced asset: /agents/yahm.gif",
+          "Referenced asset: /brand/chopsticks.png",
+          "Referenced asset: /brand/madhouse-balloon-logo-v2.png",
+          "Referenced asset: /brand/madhouse-balloon-wordmark-v1.png",
+          "Referenced asset: /brand/samuel-memoji.png",
+          "Referenced asset: /brand/sandbox.png",
+          "Referenced asset: /design/qp/qp-gothic.png",
+          "Referenced asset: /design/witgam-fox/witgam-books.png",
+          "Referenced asset: /design/witgam-fox/witgam-desk.png",
+          "Referenced asset: /design/witgam-fox/witgam-head.png",
+          "Referenced asset: /design/witgam-fox/witgam-title.png",
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "qp-dither-panel",
+      "name": "Qp Dither Panel",
+      "path": "components/qp-dither-panel.tsx",
+      "exports": [
+        "QpDitherPanel"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/design/qp-dither.tsx",
+        "components/qp-dither-panel.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/design/qp/qp-gothic.png",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "home",
+      "previewPath": "/",
+      "packageFileCount": 25,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /design/qp/qp-gothic.png",
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "reading-panel--social-dock",
+      "name": "Social Dock",
+      "path": "components/reading-panel/social-dock.tsx",
+      "exports": [
+        "SocialDock"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/reading-panel/social-dock.tsx",
+        "components/ui/tooltip.tsx",
+        "eslint.config.mjs",
+        "lib/socials.ts",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "source",
+      "previewPath": "/",
+      "packageFileCount": 25,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "reading-section",
+      "name": "Reading Section",
+      "path": "components/reading-section.tsx",
+      "exports": [
+        "ReadingSection"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/brand/flags.tsx",
+        "components/brand/social-dock.tsx",
+        "components/reading-section.tsx",
+        "components/reveal.tsx",
+        "components/ui/3d-globe.tsx",
+        "components/ui/tooltip.tsx",
+        "eslint.config.mjs",
+        "lib/socials.ts",
+        "lib/utils.ts",
+        "lib/writing.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "public/globe/earth-blue-marble.jpg",
+        "public/globe/earth-topology.png",
+        "public/reading/reading.gif",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "home",
+      "previewPath": "/",
+      "packageFileCount": 33,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2",
+          "Referenced asset: /globe/earth-blue-marble.jpg",
+          "Referenced asset: /globe/earth-topology.png",
+          "Referenced asset: /reading/reading.gif"
+        ]
+      }
+    },
+    {
+      "id": "reveal",
+      "name": "Reveal",
+      "path": "components/reveal.tsx",
+      "exports": [
+        "Reveal"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/reveal.tsx",
+        "eslint.config.mjs",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "home",
+      "previewPath": "/",
+      "packageFileCount": 22,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "site-chrome",
+      "name": "Site Chrome",
+      "path": "components/site-chrome.tsx",
+      "exports": [
+        "SiteChrome"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/background-effects.tsx",
+        "components/brand/cat-mark.tsx",
+        "components/cat-cursor.tsx",
+        "components/loading-screen.tsx",
+        "components/mobile-scale.tsx",
+        "components/overlay-controls.tsx",
+        "components/post-overlay-shell.tsx",
+        "components/site-chrome.tsx",
+        "components/toolbar.tsx",
+        "components/ui/animated-theme-toggler.tsx",
+        "components/ui/toolbar-panel.tsx",
+        "components/ui/tooltip.tsx",
+        "components/whiteboard.tsx",
+        "eslint.config.mjs",
+        "hooks/useScrollHost.ts",
+        "hooks/useSiteSounds.ts",
+        "lib/site-reset.ts",
+        "lib/ui-sound.ts",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "public/oneko.png",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "chrome",
+      "previewPath": "/",
+      "packageFileCount": 40,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2",
+          "Referenced asset: /oneko.png"
+        ]
+      }
+    },
+    {
+      "id": "toolbar-support--aurora",
+      "name": "Aurora",
+      "path": "components/toolbar-support/aurora.tsx",
+      "exports": [
+        "Aurora"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/toolbar-support/aurora.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "home",
+      "previewPath": "/",
+      "packageFileCount": 23,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "toolbar-support--bubble-field",
+      "name": "Bubble Field",
+      "path": "components/toolbar-support/bubble-field.tsx",
+      "exports": [
+        "BubbleField"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/toolbar-support/bubble-field.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "home",
+      "previewPath": "/",
+      "packageFileCount": 23,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "toolbar-support--hue-slider",
+      "name": "Hue Slider",
+      "path": "components/toolbar-support/hue-slider.tsx",
+      "exports": [
+        "HueSlider"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/toolbar-support/hue-slider.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "home",
+      "previewPath": "/",
+      "packageFileCount": 23,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "toolbar",
+      "name": "Toolbar",
+      "path": "components/toolbar.tsx",
+      "exports": [
+        "Toolbar"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/background-effects.tsx",
+        "components/brand/cat-mark.tsx",
+        "components/cat-cursor.tsx",
+        "components/toolbar.tsx",
+        "components/ui/animated-theme-toggler.tsx",
+        "components/ui/toolbar-panel.tsx",
+        "components/ui/tooltip.tsx",
+        "components/whiteboard.tsx",
+        "eslint.config.mjs",
+        "hooks/useScrollHost.ts",
+        "hooks/useSiteSounds.ts",
+        "lib/site-reset.ts",
+        "lib/ui-sound.ts",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "public/oneko.png",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "chrome",
+      "previewPath": "/",
+      "packageFileCount": 35,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2",
+          "Referenced asset: /oneko.png"
+        ]
+      }
+    },
+    {
+      "id": "ui--3d-globe",
+      "name": "3d Globe",
+      "path": "components/ui/3d-globe.tsx",
+      "exports": [
+        "Globe3D",
+        "Globe3DConfig",
+        "GlobeMarker",
+        "default"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/ui/3d-globe.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "public/globe/earth-blue-marble.jpg",
+        "public/globe/earth-topology.png",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "home",
+      "previewPath": "/",
+      "packageFileCount": 25,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2",
+          "Referenced asset: /globe/earth-blue-marble.jpg",
+          "Referenced asset: /globe/earth-topology.png"
+        ]
+      }
+    },
+    {
+      "id": "ui--animated-theme-toggler",
+      "name": "Animated Theme Toggler",
+      "path": "components/ui/animated-theme-toggler.tsx",
+      "exports": [
+        "AnimatedThemeToggler",
+        "TransitionVariant"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/ui/animated-theme-toggler.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "chrome",
+      "previewPath": "/",
+      "packageFileCount": 23,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "ui--button",
+      "name": "Button",
+      "path": "components/ui/button.tsx",
+      "exports": [
+        "Button",
+        "buttonVariants"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/ui/button.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "home",
+      "previewPath": "/",
+      "packageFileCount": 23,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "ui--canvas-reveal-effect",
+      "name": "Canvas Reveal Effect",
+      "path": "components/ui/canvas-reveal-effect.tsx",
+      "exports": [
+        "CanvasRevealEffect"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/ui/canvas-reveal-effect.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "source",
+      "previewPath": "/",
+      "packageFileCount": 23,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "ui--input",
+      "name": "Input",
+      "path": "components/ui/input.tsx",
+      "exports": [
+        "Input"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/ui/input.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "sandbox",
+      "previewPath": "/sandbox",
+      "packageFileCount": 23,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "ui--slider",
+      "name": "Slider",
+      "path": "components/ui/slider.tsx",
+      "exports": [
+        "Slider"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/ui/slider.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "sandbox",
+      "previewPath": "/sandbox",
+      "packageFileCount": 23,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "ui--sonner",
+      "name": "Sonner",
+      "path": "components/ui/sonner.tsx",
+      "exports": [
+        "Toaster"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/ui/sonner.tsx",
+        "eslint.config.mjs",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "chrome",
+      "previewPath": "/",
+      "packageFileCount": 22,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "ui--toolbar-panel",
+      "name": "Toolbar Panel",
+      "path": "components/ui/toolbar-panel.tsx",
+      "exports": [
+        "ToolbarPanel"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/ui/toolbar-panel.tsx",
+        "eslint.config.mjs",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "chrome",
+      "previewPath": "/",
+      "packageFileCount": 22,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "ui--tooltip",
+      "name": "Tooltip",
+      "path": "components/ui/tooltip.tsx",
+      "exports": [
+        "Tip",
+        "Tooltip",
+        "TooltipContent",
+        "TooltipProvider",
+        "TooltipTrigger"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/ui/tooltip.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "chrome",
+      "previewPath": "/",
+      "packageFileCount": 23,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "whiteboard",
+      "name": "Whiteboard",
+      "path": "components/whiteboard.tsx",
+      "exports": [
+        "Whiteboard"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/whiteboard.tsx",
+        "eslint.config.mjs",
+        "lib/site-reset.ts",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "chrome",
+      "previewPath": "/",
+      "packageFileCount": 24,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "witgam-panel",
+      "name": "Witgam Panel",
+      "path": "components/witgam-panel.tsx",
+      "exports": [
+        "WitgamPanel"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/witgam-panel.tsx",
+        "eslint.config.mjs",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/design/witgam-fox/witgam-books.png",
+        "public/design/witgam-fox/witgam-desk.png",
+        "public/design/witgam-fox/witgam-head.png",
+        "public/design/witgam-fox/witgam-title.png",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "home",
+      "previewPath": "/",
+      "packageFileCount": 26,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /design/witgam-fox/witgam-books.png",
+          "Referenced asset: /design/witgam-fox/witgam-desk.png",
+          "Referenced asset: /design/witgam-fox/witgam-head.png",
+          "Referenced asset: /design/witgam-fox/witgam-title.png",
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "writing-section",
+      "name": "Writing Section",
+      "path": "components/writing-section.tsx",
+      "exports": [
+        "WritingSection"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/brand/writing-wordmark.tsx",
+        "components/post-overlay-shell.tsx",
+        "components/reveal.tsx",
+        "components/writing-section.tsx",
+        "components/writing/cat-journal.module.css",
+        "components/writing/crisis-governance.module.css",
+        "components/writing/crisis-governance.tsx",
+        "components/writing/human-in-the-loop.module.css",
+        "components/writing/human-in-the-loop.tsx",
+        "components/writing/human-ink.tsx",
+        "components/writing/i-love-my-cats.tsx",
+        "components/writing/post-assets.tsx",
+        "components/writing/reading-surface.module.css",
+        "eslint.config.mjs",
+        "hooks/useHoverFocus.ts",
+        "lib/utils.ts",
+        "lib/writing.ts",
+        "lib/writing/crisis-governance.json",
+        "lib/writing/human-in-the-loop.json",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "public/writing/chi-chi/chi-chi-bed.jpg",
+        "public/writing/chi-chi/chi-chi-cat-tree.jpg",
+        "public/writing/chi-chi/chi-chi-rooftop.jpg",
+        "public/writing/chi-chi/chi-chi-sunbeam.jpg",
+        "public/writing/chi-chi/chi-chi-video-2-poster.jpg",
+        "public/writing/chi-chi/chi-chi-video-2.gif",
+        "public/writing/chi-chi/chi-chi-video-2.mov",
+        "public/writing/chi-chi/chi-chi-video-poster.jpg",
+        "public/writing/chi-chi/chi-chi-video.gif",
+        "public/writing/chi-chi/chi-chi-video.mp4",
+        "public/writing/chi-chi/chi-chi-window.jpg",
+        "public/writing/chi-chi/woto-woto-bed.jpg",
+        "public/writing/chi-chi/woto-woto-face.jpg",
+        "public/writing/chi-chi/woto-woto-lap.jpg",
+        "public/writing/chi-chi/woto-woto-video-poster.jpg",
+        "public/writing/chi-chi/woto-woto-video.gif",
+        "public/writing/chi-chi/woto-woto-video.mov",
+        "public/writing/chi-chi/woto-woto-window.jpg",
+        "public/writing/crisis-governance/world-war-z.jpg",
+        "public/writing/crisis-governance/zone-one.jpg",
+        "public/writing/human-in-the-loop/choice.svg",
+        "public/writing/human-in-the-loop/line-cover.svg",
+        "public/writing/human-in-the-loop/loop.svg",
+        "public/writing/human-in-the-loop/voice.svg",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "writing",
+      "previewPath": "/#writing",
+      "packageFileCount": 63,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Dynamic asset prefix: /writing/",
+          "Referenced asset directory: /writing/",
+          "Referenced asset directory: /writing/chi-chi",
+          "Referenced asset: /fonts/cat.woff2",
+          "Referenced asset: /writing/chi-chi/chi-chi-bed.jpg",
+          "Referenced asset: /writing/chi-chi/woto-woto-face.jpg",
+          "Referenced asset: /writing/chi-chi/woto-woto-window.jpg",
+          "Referenced asset: /writing/crisis-governance/world-war-z.jpg",
+          "Referenced asset: /writing/crisis-governance/zone-one.jpg",
+          "Referenced asset: /writing/human-in-the-loop/line-cover.svg"
+        ]
+      }
+    },
+    {
+      "id": "writing--cat-name",
+      "name": "Cat Name",
+      "path": "components/writing/cat-name.tsx",
+      "exports": [
+        "CatName",
+        "CatPostTitle"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/writing/cat-name.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "writing",
+      "previewPath": "/#writing",
+      "packageFileCount": 23,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "writing--crisis-governance",
+      "name": "Crisis Governance",
+      "path": "components/writing/crisis-governance.tsx",
+      "exports": [
+        "CrisisGovernance"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/writing/crisis-governance.module.css",
+        "components/writing/crisis-governance.tsx",
+        "eslint.config.mjs",
+        "lib/writing/crisis-governance.json",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "public/writing/crisis-governance/world-war-z.jpg",
+        "public/writing/crisis-governance/zone-one.jpg",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "writing",
+      "previewPath": "/writing/crisis-governance-necropolitics",
+      "packageFileCount": 26,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2",
+          "Referenced asset: /writing/crisis-governance/world-war-z.jpg",
+          "Referenced asset: /writing/crisis-governance/zone-one.jpg"
+        ]
+      }
+    },
+    {
+      "id": "writing--human-in-the-loop",
+      "name": "Human In The Loop",
+      "path": "components/writing/human-in-the-loop.tsx",
+      "exports": [
+        "HumanInTheLoop"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/writing/human-in-the-loop.module.css",
+        "components/writing/human-in-the-loop.tsx",
+        "components/writing/human-ink.tsx",
+        "eslint.config.mjs",
+        "lib/writing/human-in-the-loop.json",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "writing",
+      "previewPath": "/writing/human-in-the-loop",
+      "packageFileCount": 25,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "writing--human-ink",
+      "name": "Human Ink",
+      "path": "components/writing/human-ink.tsx",
+      "exports": [
+        "HumanInk"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/writing/human-in-the-loop.module.css",
+        "components/writing/human-ink.tsx",
+        "eslint.config.mjs",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "writing",
+      "previewPath": "/#writing",
+      "packageFileCount": 23,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "writing--i-love-my-cats",
+      "name": "I Love My Cats",
+      "path": "components/writing/i-love-my-cats.tsx",
+      "exports": [
+        "ILoveMyCats"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/writing/cat-journal.module.css",
+        "components/writing/i-love-my-cats.tsx",
+        "eslint.config.mjs",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "public/writing/chi-chi/chi-chi-bed.jpg",
+        "public/writing/chi-chi/chi-chi-cat-tree.jpg",
+        "public/writing/chi-chi/chi-chi-rooftop.jpg",
+        "public/writing/chi-chi/chi-chi-sunbeam.jpg",
+        "public/writing/chi-chi/chi-chi-video-2-poster.jpg",
+        "public/writing/chi-chi/chi-chi-video-2.gif",
+        "public/writing/chi-chi/chi-chi-video-2.mov",
+        "public/writing/chi-chi/chi-chi-video-poster.jpg",
+        "public/writing/chi-chi/chi-chi-video.gif",
+        "public/writing/chi-chi/chi-chi-video.mp4",
+        "public/writing/chi-chi/chi-chi-window.jpg",
+        "public/writing/chi-chi/woto-woto-bed.jpg",
+        "public/writing/chi-chi/woto-woto-face.jpg",
+        "public/writing/chi-chi/woto-woto-lap.jpg",
+        "public/writing/chi-chi/woto-woto-video-poster.jpg",
+        "public/writing/chi-chi/woto-woto-video.gif",
+        "public/writing/chi-chi/woto-woto-video.mov",
+        "public/writing/chi-chi/woto-woto-window.jpg",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "writing",
+      "previewPath": "/writing/chi-chi-woto",
+      "packageFileCount": 41,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset directory: /writing/chi-chi",
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "writing--loader-demo",
+      "name": "Loader Demo",
+      "path": "components/writing/loader-demo.tsx",
+      "exports": [
+        "LoaderDemo"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/loading-screen.tsx",
+        "components/writing/loader-demo.tsx",
+        "eslint.config.mjs",
+        "lib/ui-sound.ts",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "writing",
+      "previewPath": "/#writing",
+      "packageFileCount": 25,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "writing--post-assets",
+      "name": "Post Assets",
+      "path": "components/writing/post-assets.tsx",
+      "exports": [
+        "POST_THUMBS",
+        "PostAssets"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/writing/post-assets.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "public/writing/chi-chi/chi-chi-bed.jpg",
+        "public/writing/chi-chi/woto-woto-face.jpg",
+        "public/writing/chi-chi/woto-woto-window.jpg",
+        "public/writing/crisis-governance/world-war-z.jpg",
+        "public/writing/crisis-governance/zone-one.jpg",
+        "public/writing/human-in-the-loop/line-cover.svg",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "writing",
+      "previewPath": "/#writing",
+      "packageFileCount": 29,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2",
+          "Referenced asset: /writing/chi-chi/chi-chi-bed.jpg",
+          "Referenced asset: /writing/chi-chi/woto-woto-face.jpg",
+          "Referenced asset: /writing/chi-chi/woto-woto-window.jpg",
+          "Referenced asset: /writing/crisis-governance/world-war-z.jpg",
+          "Referenced asset: /writing/crisis-governance/zone-one.jpg",
+          "Referenced asset: /writing/human-in-the-loop/line-cover.svg"
+        ]
+      }
+    },
+    {
+      "id": "writing--prose-kit",
+      "name": "Prose Kit",
+      "path": "components/writing/prose-kit.tsx",
+      "exports": [
+        "Accent",
+        "Colored",
+        "Fancy",
+        "MarkKind",
+        "MarkThumb",
+        "PlaceholderGif",
+        "PlaceholderImage",
+        "PlaceholderVideo",
+        "PostImage",
+        "Tip"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/ui/tooltip.tsx",
+        "components/writing/prose-kit.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "writing",
+      "previewPath": "/#writing",
+      "packageFileCount": 24,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "writing--video-player",
+      "name": "Video Player",
+      "path": "components/writing/video-player.tsx",
+      "exports": [
+        "VideoPlayer"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/writing/video-player.tsx",
+        "eslint.config.mjs",
+        "lib/utils.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "writing",
+      "previewPath": "/#writing",
+      "packageFileCount": 23,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    },
+    {
+      "id": "writing--writing-feed",
+      "name": "Writing Feed",
+      "path": "components/writing/writing-feed.tsx",
+      "exports": [
+        "WritingFeed"
+      ],
+      "files": [
+        ".dockerignore",
+        ".gitignore",
+        ".npmrc",
+        "Dockerfile",
+        "LICENSE",
+        "NOTICE.md",
+        "README.md",
+        "TEMPLATE.md",
+        "app/globals.css",
+        "components.json",
+        "components/reveal.tsx",
+        "components/writing/writing-feed.tsx",
+        "eslint.config.mjs",
+        "lib/writing.ts",
+        "next.config.ts",
+        "package.json",
+        "pnpm-lock.yaml",
+        "pnpm-workspace.yaml",
+        "postcss.config.mjs",
+        "proxy.ts",
+        "public/fonts/cat.woff2",
+        "public/writing/chi-chi/chi-chi-bed.jpg",
+        "public/writing/chi-chi/chi-chi-cat-tree.jpg",
+        "public/writing/chi-chi/chi-chi-rooftop.jpg",
+        "public/writing/chi-chi/chi-chi-sunbeam.jpg",
+        "public/writing/chi-chi/chi-chi-video-2-poster.jpg",
+        "public/writing/chi-chi/chi-chi-video-2.gif",
+        "public/writing/chi-chi/chi-chi-video-2.mov",
+        "public/writing/chi-chi/chi-chi-video-poster.jpg",
+        "public/writing/chi-chi/chi-chi-video.gif",
+        "public/writing/chi-chi/chi-chi-video.mp4",
+        "public/writing/chi-chi/chi-chi-window.jpg",
+        "public/writing/chi-chi/woto-woto-bed.jpg",
+        "public/writing/chi-chi/woto-woto-face.jpg",
+        "public/writing/chi-chi/woto-woto-lap.jpg",
+        "public/writing/chi-chi/woto-woto-video-poster.jpg",
+        "public/writing/chi-chi/woto-woto-video.gif",
+        "public/writing/chi-chi/woto-woto-video.mov",
+        "public/writing/chi-chi/woto-woto-window.jpg",
+        "public/writing/crisis-governance/world-war-z.jpg",
+        "public/writing/crisis-governance/zone-one.jpg",
+        "public/writing/human-in-the-loop/choice.svg",
+        "public/writing/human-in-the-loop/line-cover.svg",
+        "public/writing/human-in-the-loop/loop.svg",
+        "public/writing/human-in-the-loop/voice.svg",
+        "tsconfig.json",
+        "types/poly-decomp.d.ts"
+      ],
+      "context": "writing",
+      "previewPath": "/#writing",
+      "packageFileCount": 48,
+      "contextRequirements": [
+        "Original Next.js App Router with @/* alias",
+        "Original theme, tooltip, font, toast, and gradient providers as applicable",
+        "Original global CSS, DOM roots and route context as applicable"
+      ],
+      "assetSelection": {
+        "mode": "references",
+        "reasons": [
+          "Dynamic asset prefix: /writing/",
+          "Referenced asset directory: /writing/",
+          "Referenced asset: /fonts/cat.woff2"
+        ]
+      }
+    }
+  ],
+  "archive": {
+    "path": "/r/personal-site.zip",
+    "sha256": "c70909c443a4a0e10f8481eba5d1689158ccd5f2cb92b98c4d32adcea2e96fee",
+    "bytes": 92777848
+  },
+  "runtime": {
+    "node": "24",
+    "pnpm": "11.26.0"
+  }
+}

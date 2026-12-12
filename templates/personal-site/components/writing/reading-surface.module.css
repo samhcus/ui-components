@@ -1,0 +1,23 @@
+/* Keep the site's backdrop as a tint, with a reliable local palette for reading. */
+.surface {
+  --foreground: #262720;
+  --muted-foreground: #5e6257;
+  --border: #dddfd5;
+  --card: #fafbf7;
+  --brand: #3157bc;
+  color: var(--foreground);
+  background-color: color-mix(in srgb, var(--background) 8%, #fafbf7);
+  font-family: var(--font-inter), sans-serif;
+  min-height: 100svh;
+}
+:global(.dark) .surface {
+  --foreground: #e9ebe3;
+  --muted-foreground: #a5aa9d;
+  --border: #383d33;
+  --card: #171b16;
+  --brand: #aac1ff;
+  background-color: color-mix(in srgb, var(--background) 10%, #171b16);
+  color-scheme: dark;
+}
+.surface ::selection { background: #b8c9f3; color: #142044; }
+:global(.dark) .surface ::selection { background: #415779; color: #f3f7ff; }
