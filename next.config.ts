@@ -2,6 +2,10 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   output: "standalone",
+  outputFileTracingIncludes: {
+    "/api/site-template/*": ["./templates/**/*"],
+    "/templates/personal-site": ["./templates/*manifest.json"],
+  },
 
   // Remote image hosts allowed through next/image. Unsplash serves the free
   // editorial photography used in the writing posts.

@@ -1,0 +1,37 @@
+.post { --ink: #4d609b; position: relative; isolation: isolate; padding-bottom: 72px; color: var(--foreground); }
+:global(.dark) .post { --ink: #a2b4e2; }
+.header, .body { position: relative; z-index: 1; }
+.header { padding: 22px 0 36px; margin-bottom: 26px; }
+.header h1 { margin: 0; font-family: var(--font-newsreader), Georgia, serif; font-size: clamp(64px, 8vw, 82px); line-height: .98; letter-spacing: -.055em; font-weight: 430; }
+.byline { display: flex; flex-direction: column; gap: 3px; margin-top: 20px; font: 12px/1.65 var(--font-inter), sans-serif; color: var(--muted-foreground); }
+.byline > span:first-child { color: var(--foreground); font-weight: 500; }
+.lede, .body { font-family: var(--font-newsreader), Georgia, serif; font-size: 21px; line-height: 1.65; letter-spacing: -0.012em; font-weight: 400; }
+.lede { margin-top: 30px; font-size: 20px; line-height: 1.5; }
+.lede p { margin: 0 0 12px; }
+.body p { margin: 0 0 1.35em; }
+.body strong { font-weight: 600; }
+.body .choice { margin-top: 54px; }
+.choice > strong { display: block; font-size: 31px; font-weight: 430; line-height: 1.2; letter-spacing: -0.025em; margin-bottom: 18px; max-width: 490px; text-wrap: balance; }
+.exchange { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.6fr); gap: 34px; margin: 52px 0; padding: 10px 0 24px; }
+.exchange blockquote { align-self: start; border: 0; padding: 0; margin: 0; font: 15px/1.7 var(--font-inter), sans-serif; letter-spacing: -0.015em; color: var(--muted-foreground); }
+.exchange p { margin-bottom: 0; }
+.conviction { display: block; margin-top: 24px; font-size: 27px; line-height: 1.2; letter-spacing: -0.025em; text-wrap: balance; }
+.ending { padding: 4px 0 16px; }
+.inkCanvas { position: absolute; top: 0; left: -54px; width: calc(100% + 108px); height: 100%; pointer-events: none; overflow: hidden; z-index: 0; stroke: var(--ink); stroke-width: 1.65; }
+.inkCanvas path { visibility: hidden; }
+.inkCanvas[data-ready] path { visibility: visible; }
+.inkCanvas path:first-child { stroke-width: 2; }
+@media (max-width: 600px) {
+  .header { padding-top: 12px; margin-bottom: 26px; padding-bottom: 20px; }
+  .header h1 { font-size: clamp(51px, 14vw, 68px); }
+  .byline { margin-top: 28px; font-size: 12px; }
+  .lede { margin-top: 28px; font-size: 21px; }
+  .lede p:last-child { margin-bottom: 0; }
+  .inkCanvas { left: -18px; width: calc(100% + 36px); stroke-width: 1.4; }
+  .body { font-size: 20px; line-height: 1.6; }
+  .choice > strong { font-size: 29px; }
+  .exchange { grid-template-columns: 1fr; gap: 26px; margin-block: 32px; padding-block: 26px; }
+  .exchange blockquote { padding-left: 10px; border: 0; font-size: 15px; }
+  .conviction { font-size: 27px; }
+}
+@media print { .inkCanvas { display: none; } .header { break-inside: avoid; } .body { font-size: 12pt; } .exchange { break-inside: avoid; } }

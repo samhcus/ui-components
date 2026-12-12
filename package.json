@@ -5,11 +5,14 @@
   "scripts": {
     "dev": "next dev --hostname 0.0.0.0",
     "registry:build": "node scripts/build-registry.mjs",
-    "build": "node scripts/build-registry.mjs && next build",
+    "build": "node scripts/build-site-template.mjs && node scripts/build-registry.mjs && next build",
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
-    "test:library": "node tests/ui-library.browser.mjs"
+    "test:library": "node tests/run-library.mjs",
+    "template:build": "node scripts/build-site-template.mjs",
+    "template:verify": "node scripts/verify-site-template.mjs",
+    "test:template": "node tests/site-template.browser.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.5.0",

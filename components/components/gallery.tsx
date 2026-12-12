@@ -405,6 +405,7 @@ export function ComponentsGallery({ items }: { items: Item[] }) {
 
   return (
     <section className="library-gallery px-8 pt-12 pb-24 min-[1700px]:px-14 max-md:px-4 max-md:pt-10 max-md:pb-16">
+      <div className="template-gallery-link"><div><strong>Personal site template</strong><p>The complete samhc.us site and every original component.</p></div><a href="/templates/personal-site">Preview, source & download ↗</a></div>
       {/* Mobile header — the phone canvas has no left rail, so Samuel's mark
           sits top-left over the search + category strip. */}
       <div className="library-mobile md:hidden">
